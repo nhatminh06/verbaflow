@@ -1,0 +1,10 @@
+[
+  {"source_language":"en","target_language":"es","source_term":"robot arm","preferred_translation":"brazo robótico","alternatives":["brazo del robot"],"example_context":"The robot arm moves a workpiece.","disambiguation_note":"Industrial manipulator, not a human limb."},
+  {"source_language":"en","target_language":"es","source_term":"end effector","preferred_translation":"efector final","alternatives":["efector de extremo"],"example_context":"The gripper is the end effector."},
+  {"source_language":"en","target_language":"es","source_term":"emergency stop","preferred_translation":"parada de emergencia","alternatives":["detención de emergencia"],"example_context":"Press the emergency stop before maintenance."},
+  {"source_language":"en","target_language":"es","source_term":"teach pendant","preferred_translation":"terminal de programación","alternatives":["colgante de enseñanza"],"example_context":"Use the teach pendant to jog the robot."},
+  {"source_language":"es","target_language":"en","source_term":"brazo robótico","preferred_translation":"robot arm","alternatives":["robotic arm"],"example_context":"El brazo robótico mueve una pieza."},
+  {"source_language":"es","target_language":"en","source_term":"efector final","preferred_translation":"end effector","alternatives":["end-effect device"],"example_context":"La pinza es el efector final."},
+  {"source_language":"es","target_language":"en","source_term":"parada de emergencia","preferred_translation":"emergency stop","alternatives":["emergency shutdown"],"example_context":"Pulse la parada de emergencia."},
+  {"source_language":"es","target_language":"en","source_term":"terminal de programación","preferred_translation":"teach pendant","alternatives":["programming terminal"],"example_context":"Use el terminal de programación para mover el robot."}
+]

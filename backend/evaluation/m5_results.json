@@ -1,0 +1,824 @@
+{
+  "dataset": "backend/evaluation/m5_heldout.json",
+  "glossary": "backend/evaluation/m5_demo_glossary.json",
+  "samples": 12,
+  "model_revisions": {
+    "embedding": "bf3bf13ab40c3157080a7ab344c831b9ad18b5eb",
+    "en_es": "5bc4493d463cf000c1f0b50f8d56886a392ed4ab",
+    "es_en": "c96e2c5399ebfae4fc43d9669556b9afa74bb69d"
+  },
+  "modes": {
+    "baseline": {
+      "bleu": 48.89945121112376,
+      "chrf": 65.88351303368295,
+      "retrieval_precision": null,
+      "retrieval_recall": 0.0,
+      "preferred_term_presence": null,
+      "latency_ms_median": 48.33072950714268,
+      "latency_ms_all": [
+        25571.50408398593,
+        60.35762498504482,
+        68.06479100487195,
+        48.08949999278411,
+        44.70737502560951,
+        53.130249987589195,
+        60296.8764170073,
+        44.53450001892634,
+        41.67595799663104,
+        37.41266697761603,
+        48.57195902150124,
+        33.31049997359514
+      ],
+      "examples": [
+        {
+          "source": "Inspect the robot arm before startup.",
+          "hypothesis": "Inspeccione el brazo del robot antes de iniciar.",
+          "expected": [
+            "robot arm"
+          ],
+          "retrieved": [],
+          "evidence": []
+        },
+        {
+          "source": "Replace the end effector after locking out power.",
+          "hypothesis": "Reemplazar el efector final después de bloquear la energía.",
+          "expected": [
+            "end effector"
+          ],
+          "retrieved": [],
+          "evidence": []
+        },
+        {
+          "source": "Press the emergency stop if the cell door opens.",
+          "hypothesis": "Presiona la parada de emergencia si la puerta de la celda se abre.",
+          "expected": [
+            "emergency stop"
+          ],
+          "retrieved": [],
+          "evidence": []
+        },
+        {
+          "source": "Jog axis two with the teach pendant.",
+          "hypothesis": "Eje de trote dos con el colgante de enseñanza.",
+          "expected": [
+            "teach pendant"
+          ],
+          "retrieved": [],
+          "evidence": []
+        },
+        {
+          "source": "The manipulator moves the part into the fixture.",
+          "hypothesis": "El manipulador mueve la parte hacia el dispositivo.",
+          "expected": [
+            "robot arm"
+          ],
+          "retrieved": [],
+          "evidence": []
+        },
+        {
+          "source": "Verify the safety relay before production.",
+          "hypothesis": "Verifique el relé de seguridad antes de la producción.",
+          "expected": [],
+          "retrieved": [],
+          "evidence": []
+        },
+        {
+          "source": "Inspeccione el brazo robótico antes del arranque.",
+          "hypothesis": "Check the robotic arm before the start.",
+          "expected": [
+            "brazo robótico"
+          ],
+          "retrieved": [],
+          "evidence": []
+        },
+        {
+          "source": "Cambie el efector final después de cortar la energía.",
+          "hypothesis": "Change the final effector after cutting the power.",
+          "expected": [
+            "efector final"
+          ],
+          "retrieved": [],
+          "evidence": []
+        },
+        {
+          "source": "Pulse la parada de emergencia si se abre la puerta.",
+          "hypothesis": "Press the emergency stop if the door opens.",
+          "expected": [
+            "parada de emergencia"
+          ],
+          "retrieved": [],
+          "evidence": []
+        },
+        {
+          "source": "Mueva el eje dos con el terminal de programación.",
+          "hypothesis": "Move axis two with the programming terminal.",
+          "expected": [
+            "terminal de programación"
+          ],
+          "retrieved": [],
+          "evidence": []
+        },
+        {
+          "source": "El manipulador coloca la pieza en el útil.",
+          "hypothesis": "The manipulator places the piece in the tool.",
+          "expected": [
+            "brazo robótico"
+          ],
+          "retrieved": [],
+          "evidence": []
+        },
+        {
+          "source": "Compruebe el relé de seguridad antes de producir.",
+          "hypothesis": "Check the safety relay before producing.",
+          "expected": [],
+          "retrieved": [],
+          "evidence": []
+        }
+      ]
+    },
+    "exact": {
+      "bleu": 60.86866228607729,
+      "chrf": 74.92260389571138,
+      "retrieval_precision": 1.0,
+      "retrieval_recall": 0.8,
+      "preferred_term_presence": 0.875,
+      "latency_ms_median": 45.77941700699739,
+      "latency_ms_all": [
+        51.89516698010266,
+        58.8360000110697,
+        65.9604589745868,
+        47.49012499814853,
+        43.94933397998102,
+        50.913084007333964,
+        36.867541988613084,
+        44.06870901584625,
+        40.406291984254494,
+        36.83816600823775,
+        48.14200001419522,
+        33.60462500131689
+      ],
+      "examples": [
+        {
+          "source": "Inspect the robot arm before startup.",
+          "hypothesis": "Inspeccione el brazo robótico antes de iniciar.",
+          "expected": [
+            "robot arm"
+          ],
+          "retrieved": [
+            "robot arm"
+          ],
+          "evidence": [
+            {
+              "entry_id": "f82918ad836c4ee0b86452267901b0e8",
+              "source_term": "robot arm",
+              "preferred_translation": "brazo robótico",
+              "method": "exact",
+              "similarity": null,
+              "matched_span": [
+                12,
+                21
+              ],
+              "applied": true,
+              "reason": "validated_alternative_normalized"
+            }
+          ]
+        },
+        {
+          "source": "Replace the end effector after locking out power.",
+          "hypothesis": "Reemplazar el efector final después de bloquear la energía.",
+          "expected": [
+            "end effector"
+          ],
+          "retrieved": [
+            "end effector"
+          ],
+          "evidence": [
+            {
+              "entry_id": "ca8ea57e1b6b45af8d7c00c889416440",
+              "source_term": "end effector",
+              "preferred_translation": "efector final",
+              "method": "exact",
+              "similarity": null,
+              "matched_span": [
+                12,
+                24
+              ],
+              "applied": true,
+              "reason": "preferred_already_present"
+            }
+          ]
+        },
+        {
+          "source": "Press the emergency stop if the cell door opens.",
+          "hypothesis": "Presiona la parada de emergencia si la puerta de la celda se abre.",
+          "expected": [
+            "emergency stop"
+          ],
+          "retrieved": [
+            "emergency stop"
+          ],
+          "evidence": [
+            {
+              "entry_id": "6aa55008962349f28ce143df369afc4f",
+              "source_term": "emergency stop",
+              "preferred_translation": "parada de emergencia",
+              "method": "exact",
+              "similarity": null,
+              "matched_span": [
+                10,
+                24
+              ],
+              "applied": true,
+              "reason": "preferred_already_present"
+            }
+          ]
+        },
+        {
+          "source": "Jog axis two with the teach pendant.",
+          "hypothesis": "Eje de trote dos con el terminal de programación.",
+          "expected": [
+            "teach pendant"
+          ],
+          "retrieved": [
+            "teach pendant"
+          ],
+          "evidence": [
+            {
+              "entry_id": "dae55337dd8a46f18bead6fcb3e48e7e",
+              "source_term": "teach pendant",
+              "preferred_translation": "terminal de programación",
+              "method": "exact",
+              "similarity": null,
+              "matched_span": [
+                22,
+                35
+              ],
+              "applied": true,
+              "reason": "validated_alternative_normalized"
+            }
+          ]
+        },
+        {
+          "source": "The manipulator moves the part into the fixture.",
+          "hypothesis": "El manipulador mueve la parte hacia el dispositivo.",
+          "expected": [
+            "robot arm"
+          ],
+          "retrieved": [],
+          "evidence": []
+        },
+        {
+          "source": "Verify the safety relay before production.",
+          "hypothesis": "Verifique el relé de seguridad antes de la producción.",
+          "expected": [],
+          "retrieved": [],
+          "evidence": []
+        },
+        {
+          "source": "Inspeccione el brazo robótico antes del arranque.",
+          "hypothesis": "Check the robot arm before the start.",
+          "expected": [
+            "brazo robótico"
+          ],
+          "retrieved": [
+            "brazo robótico"
+          ],
+          "evidence": [
+            {
+              "entry_id": "75fc7e2e8ab84a3ab128faa0db574ca7",
+              "source_term": "brazo robótico",
+              "preferred_translation": "robot arm",
+              "method": "exact",
+              "similarity": null,
+              "matched_span": [
+                15,
+                29
+              ],
+              "applied": true,
+              "reason": "validated_alternative_normalized"
+            }
+          ]
+        },
+        {
+          "source": "Cambie el efector final después de cortar la energía.",
+          "hypothesis": "Change the final effector after cutting the power.",
+          "expected": [
+            "efector final"
+          ],
+          "retrieved": [
+            "efector final"
+          ],
+          "evidence": [
+            {
+              "entry_id": "71bf547fe267450fb07991376a499b5a",
+              "source_term": "efector final",
+              "preferred_translation": "end effector",
+              "method": "exact",
+              "similarity": null,
+              "matched_span": [
+                10,
+                23
+              ],
+              "applied": false,
+              "reason": "preferred_not_verified_in_output"
+            }
+          ]
+        },
+        {
+          "source": "Pulse la parada de emergencia si se abre la puerta.",
+          "hypothesis": "Press the emergency stop if the door opens.",
+          "expected": [
+            "parada de emergencia"
+          ],
+          "retrieved": [
+            "parada de emergencia"
+          ],
+          "evidence": [
+            {
+              "entry_id": "01899fcbf1e64ca9829cb67a2b1abafb",
+              "source_term": "parada de emergencia",
+              "preferred_translation": "emergency stop",
+              "method": "exact",
+              "similarity": null,
+              "matched_span": [
+                9,
+                29
+              ],
+              "applied": true,
+              "reason": "preferred_already_present"
+            }
+          ]
+        },
+        {
+          "source": "Mueva el eje dos con el terminal de programación.",
+          "hypothesis": "Move axis two with the teach pendant.",
+          "expected": [
+            "terminal de programación"
+          ],
+          "retrieved": [
+            "terminal de programación"
+          ],
+          "evidence": [
+            {
+              "entry_id": "205c4145647a4acdae9fdac9ea0b675f",
+              "source_term": "terminal de programación",
+              "preferred_translation": "teach pendant",
+              "method": "exact",
+              "similarity": null,
+              "matched_span": [
+                24,
+                48
+              ],
+              "applied": true,
+              "reason": "validated_alternative_normalized"
+            }
+          ]
+        },
+        {
+          "source": "El manipulador coloca la pieza en el útil.",
+          "hypothesis": "The manipulator places the piece in the tool.",
+          "expected": [
+            "brazo robótico"
+          ],
+          "retrieved": [],
+          "evidence": []
+        },
+        {
+          "source": "Compruebe el relé de seguridad antes de producir.",
+          "hypothesis": "Check the safety relay before producing.",
+          "expected": [],
+          "retrieved": [],
+          "evidence": []
+        }
+      ]
+    },
+    "semantic": {
+      "bleu": 50.631865013614664,
+      "chrf": 66.48526701237584,
+      "retrieval_precision": 1.0,
+      "retrieval_recall": 0.3,
+      "preferred_term_presence": 1.0,
+      "latency_ms_median": 59.7073340031784,
+      "latency_ms_all": [
+        4048.463333019754,
+        186.21329197776504,
+        165.81962499185465,
+        59.23020900809206,
+        55.159833980724216,
+        62.35637498321012,
+        155.39916697889566,
+        54.64441698859446,
+        50.04591602482833,
+        47.20720800105482,
+        60.184458998264745,
+        44.54583302140236
+      ],
+      "examples": [
+        {
+          "source": "Inspect the robot arm before startup.",
+          "hypothesis": "Inspeccione el brazo del robot antes de iniciar.",
+          "expected": [
+            "robot arm"
+          ],
+          "retrieved": [],
+          "evidence": []
+        },
+        {
+          "source": "Replace the end effector after locking out power.",
+          "hypothesis": "Reemplazar el efector final después de bloquear la energía.",
+          "expected": [
+            "end effector"
+          ],
+          "retrieved": [],
+          "evidence": []
+        },
+        {
+          "source": "Press the emergency stop if the cell door opens.",
+          "hypothesis": "Presiona la parada de emergencia si la puerta de la celda se abre.",
+          "expected": [
+            "emergency stop"
+          ],
+          "retrieved": [
+            "emergency stop"
+          ],
+          "evidence": [
+            {
+              "entry_id": "6aa55008962349f28ce143df369afc4f",
+              "source_term": "emergency stop",
+              "preferred_translation": "parada de emergencia",
+              "method": "semantic",
+              "similarity": 0.7295,
+              "matched_span": null,
+              "applied": true,
+              "reason": "preferred_already_present"
+            }
+          ]
+        },
+        {
+          "source": "Jog axis two with the teach pendant.",
+          "hypothesis": "Eje de trote dos con el colgante de enseñanza.",
+          "expected": [
+            "teach pendant"
+          ],
+          "retrieved": [],
+          "evidence": []
+        },
+        {
+          "source": "The manipulator moves the part into the fixture.",
+          "hypothesis": "El manipulador mueve la parte hacia el dispositivo.",
+          "expected": [
+            "robot arm"
+          ],
+          "retrieved": [],
+          "evidence": []
+        },
+        {
+          "source": "Verify the safety relay before production.",
+          "hypothesis": "Verifique el relé de seguridad antes de la producción.",
+          "expected": [],
+          "retrieved": [],
+          "evidence": []
+        },
+        {
+          "source": "Inspeccione el brazo robótico antes del arranque.",
+          "hypothesis": "Check the robot arm before the start.",
+          "expected": [
+            "brazo robótico"
+          ],
+          "retrieved": [
+            "brazo robótico"
+          ],
+          "evidence": [
+            {
+              "entry_id": "75fc7e2e8ab84a3ab128faa0db574ca7",
+              "source_term": "brazo robótico",
+              "preferred_translation": "robot arm",
+              "method": "semantic",
+              "similarity": 0.7878,
+              "matched_span": null,
+              "applied": true,
+              "reason": "validated_alternative_normalized"
+            }
+          ]
+        },
+        {
+          "source": "Cambie el efector final después de cortar la energía.",
+          "hypothesis": "Change the final effector after cutting the power.",
+          "expected": [
+            "efector final"
+          ],
+          "retrieved": [],
+          "evidence": []
+        },
+        {
+          "source": "Pulse la parada de emergencia si se abre la puerta.",
+          "hypothesis": "Press the emergency stop if the door opens.",
+          "expected": [
+            "parada de emergencia"
+          ],
+          "retrieved": [
+            "parada de emergencia"
+          ],
+          "evidence": [
+            {
+              "entry_id": "01899fcbf1e64ca9829cb67a2b1abafb",
+              "source_term": "parada de emergencia",
+              "preferred_translation": "emergency stop",
+              "method": "semantic",
+              "similarity": 0.7932,
+              "matched_span": null,
+              "applied": true,
+              "reason": "preferred_already_present"
+            }
+          ]
+        },
+        {
+          "source": "Mueva el eje dos con el terminal de programación.",
+          "hypothesis": "Move axis two with the programming terminal.",
+          "expected": [
+            "terminal de programación"
+          ],
+          "retrieved": [],
+          "evidence": []
+        },
+        {
+          "source": "El manipulador coloca la pieza en el útil.",
+          "hypothesis": "The manipulator places the piece in the tool.",
+          "expected": [
+            "brazo robótico"
+          ],
+          "retrieved": [],
+          "evidence": []
+        },
+        {
+          "source": "Compruebe el relé de seguridad antes de producir.",
+          "hypothesis": "Check the safety relay before producing.",
+          "expected": [],
+          "retrieved": [],
+          "evidence": []
+        }
+      ]
+    },
+    "hybrid": {
+      "bleu": 60.86866228607729,
+      "chrf": 74.92260389571138,
+      "retrieval_precision": 1.0,
+      "retrieval_recall": 0.8,
+      "preferred_term_presence": 0.875,
+      "latency_ms_median": 58.199332997901365,
+      "latency_ms_all": [
+        76.2942919973284,
+        70.11329199303873,
+        75.23991700145416,
+        58.63479099934921,
+        55.154166999273,
+        62.18170901411213,
+        59.381291997851804,
+        53.3192919974681,
+        50.231333007104695,
+        45.22324999561533,
+        57.763874996453524,
+        43.66020899033174
+      ],
+      "examples": [
+        {
+          "source": "Inspect the robot arm before startup.",
+          "hypothesis": "Inspeccione el brazo robótico antes de iniciar.",
+          "expected": [
+            "robot arm"
+          ],
+          "retrieved": [
+            "robot arm"
+          ],
+          "evidence": [
+            {
+              "entry_id": "f82918ad836c4ee0b86452267901b0e8",
+              "source_term": "robot arm",
+              "preferred_translation": "brazo robótico",
+              "method": "exact",
+              "similarity": null,
+              "matched_span": [
+                12,
+                21
+              ],
+              "applied": true,
+              "reason": "validated_alternative_normalized"
+            }
+          ]
+        },
+        {
+          "source": "Replace the end effector after locking out power.",
+          "hypothesis": "Reemplazar el efector final después de bloquear la energía.",
+          "expected": [
+            "end effector"
+          ],
+          "retrieved": [
+            "end effector"
+          ],
+          "evidence": [
+            {
+              "entry_id": "ca8ea57e1b6b45af8d7c00c889416440",
+              "source_term": "end effector",
+              "preferred_translation": "efector final",
+              "method": "exact",
+              "similarity": null,
+              "matched_span": [
+                12,
+                24
+              ],
+              "applied": true,
+              "reason": "preferred_already_present"
+            }
+          ]
+        },
+        {
+          "source": "Press the emergency stop if the cell door opens.",
+          "hypothesis": "Presiona la parada de emergencia si la puerta de la celda se abre.",
+          "expected": [
+            "emergency stop"
+          ],
+          "retrieved": [
+            "emergency stop"
+          ],
+          "evidence": [
+            {
+              "entry_id": "6aa55008962349f28ce143df369afc4f",
+              "source_term": "emergency stop",
+              "preferred_translation": "parada de emergencia",
+              "method": "exact",
+              "similarity": null,
+              "matched_span": [
+                10,
+                24
+              ],
+              "applied": true,
+              "reason": "preferred_already_present"
+            }
+          ]
+        },
+        {
+          "source": "Jog axis two with the teach pendant.",
+          "hypothesis": "Eje de trote dos con el terminal de programación.",
+          "expected": [
+            "teach pendant"
+          ],
+          "retrieved": [
+            "teach pendant"
+          ],
+          "evidence": [
+            {
+              "entry_id": "dae55337dd8a46f18bead6fcb3e48e7e",
+              "source_term": "teach pendant",
+              "preferred_translation": "terminal de programación",
+              "method": "exact",
+              "similarity": null,
+              "matched_span": [
+                22,
+                35
+              ],
+              "applied": true,
+              "reason": "validated_alternative_normalized"
+            }
+          ]
+        },
+        {
+          "source": "The manipulator moves the part into the fixture.",
+          "hypothesis": "El manipulador mueve la parte hacia el dispositivo.",
+          "expected": [
+            "robot arm"
+          ],
+          "retrieved": [],
+          "evidence": []
+        },
+        {
+          "source": "Verify the safety relay before production.",
+          "hypothesis": "Verifique el relé de seguridad antes de la producción.",
+          "expected": [],
+          "retrieved": [],
+          "evidence": []
+        },
+        {
+          "source": "Inspeccione el brazo robótico antes del arranque.",
+          "hypothesis": "Check the robot arm before the start.",
+          "expected": [
+            "brazo robótico"
+          ],
+          "retrieved": [
+            "brazo robótico"
+          ],
+          "evidence": [
+            {
+              "entry_id": "75fc7e2e8ab84a3ab128faa0db574ca7",
+              "source_term": "brazo robótico",
+              "preferred_translation": "robot arm",
+              "method": "exact",
+              "similarity": null,
+              "matched_span": [
+                15,
+                29
+              ],
+              "applied": true,
+              "reason": "validated_alternative_normalized"
+            }
+          ]
+        },
+        {
+          "source": "Cambie el efector final después de cortar la energía.",
+          "hypothesis": "Change the final effector after cutting the power.",
+          "expected": [
+            "efector final"
+          ],
+          "retrieved": [
+            "efector final"
+          ],
+          "evidence": [
+            {
+              "entry_id": "71bf547fe267450fb07991376a499b5a",
+              "source_term": "efector final",
+              "preferred_translation": "end effector",
+              "method": "exact",
+              "similarity": null,
+              "matched_span": [
+                10,
+                23
+              ],
+              "applied": false,
+              "reason": "preferred_not_verified_in_output"
+            }
+          ]
+        },
+        {
+          "source": "Pulse la parada de emergencia si se abre la puerta.",
+          "hypothesis": "Press the emergency stop if the door opens.",
+          "expected": [
+            "parada de emergencia"
+          ],
+          "retrieved": [
+            "parada de emergencia"
+          ],
+          "evidence": [
+            {
+              "entry_id": "01899fcbf1e64ca9829cb67a2b1abafb",
+              "source_term": "parada de emergencia",
+              "preferred_translation": "emergency stop",
+              "method": "exact",
+              "similarity": null,
+              "matched_span": [
+                9,
+                29
+              ],
+              "applied": true,
+              "reason": "preferred_already_present"
+            }
+          ]
+        },
+        {
+          "source": "Mueva el eje dos con el terminal de programación.",
+          "hypothesis": "Move axis two with the teach pendant.",
+          "expected": [
+            "terminal de programación"
+          ],
+          "retrieved": [
+            "terminal de programación"
+          ],
+          "evidence": [
+            {
+              "entry_id": "205c4145647a4acdae9fdac9ea0b675f",
+              "source_term": "terminal de programación",
+              "preferred_translation": "teach pendant",
+              "method": "exact",
+              "similarity": null,
+              "matched_span": [
+                24,
+                48
+              ],
+              "applied": true,
+              "reason": "validated_alternative_normalized"
+            }
+          ]
+        },
+        {
+          "source": "El manipulador coloca la pieza en el útil.",
+          "hypothesis": "The manipulator places the piece in the tool.",
+          "expected": [
+            "brazo robótico"
+          ],
+          "retrieved": [],
+          "evidence": []
+        },
+        {
+          "source": "Compruebe el relé de seguridad antes de producir.",
+          "hypothesis": "Check the safety relay before producing.",
+          "expected": [],
+          "retrieved": [],
+          "evidence": []
+        }
+      ]
+    }
+  },
+  "peak_rss_platform_units": 1994604544,
+  "environment": {
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "python": "3.12.16"
+  }
+}

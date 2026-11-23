@@ -1,0 +1,565 @@
+[
+  {
+    "type": "ready",
+    "version": 1,
+    "session_id": "2aa3fe1e186747cba3fe832018409ebf",
+    "client_received_ms": 13
+  },
+  {
+    "type": "asr_loading",
+    "model_state": "ready",
+    "client_received_ms": 13
+  },
+  {
+    "type": "asr_ready",
+    "model_state": "ready",
+    "client_received_ms": 13
+  },
+  {
+    "type": "stats",
+    "frames_received": 11,
+    "rms": 2.8e-05,
+    "level": 2.6e-05,
+    "activity": false,
+    "session_elapsed_ms": 263,
+    "client_received_ms": 276
+  },
+  {
+    "type": "stats",
+    "frames_received": 23,
+    "rms": 4.8e-05,
+    "level": 6.5e-05,
+    "activity": false,
+    "session_elapsed_ms": 517,
+    "client_received_ms": 530
+  },
+  {
+    "type": "stats",
+    "frames_received": 35,
+    "rms": 0.000607,
+    "level": 0.000286,
+    "activity": false,
+    "session_elapsed_ms": 772,
+    "client_received_ms": 786
+  },
+  {
+    "type": "stats",
+    "frames_received": 47,
+    "rms": 0.000299,
+    "level": 0.000519,
+    "activity": false,
+    "session_elapsed_ms": 1026,
+    "client_received_ms": 1040
+  },
+  {
+    "type": "speech_segment_started",
+    "session_id": "2aa3fe1e186747cba3fe832018409ebf",
+    "utterance_id": "4c902fb25c8e440692d523e6e0d3bf5a",
+    "start_ms": 460,
+    "client_received_ms": 1061
+  },
+  {
+    "type": "stats",
+    "frames_received": 59,
+    "rms": 0.000208,
+    "level": 0.001233,
+    "activity": false,
+    "session_elapsed_ms": 1281,
+    "client_received_ms": 1294
+  },
+  {
+    "type": "stats",
+    "frames_received": 71,
+    "rms": 0.000169,
+    "level": 0.000727,
+    "activity": false,
+    "session_elapsed_ms": 1533,
+    "client_received_ms": 1547
+  },
+  {
+    "type": "stats",
+    "frames_received": 83,
+    "rms": 0.000907,
+    "level": 0.000856,
+    "activity": false,
+    "session_elapsed_ms": 1788,
+    "client_received_ms": 1802
+  },
+  {
+    "type": "stats",
+    "frames_received": 95,
+    "rms": 0.001205,
+    "level": 0.000502,
+    "activity": false,
+    "session_elapsed_ms": 2043,
+    "client_received_ms": 2057
+  },
+  {
+    "type": "transcript_partial",
+    "session_id": "2aa3fe1e186747cba3fe832018409ebf",
+    "utterance_id": "4c902fb25c8e440692d523e6e0d3bf5a",
+    "revision": 1,
+    "text": "This seems sensible.",
+    "language": "en",
+    "start_ms": 460,
+    "end_ms": 1960,
+    "is_final": false,
+    "inference_latency_ms": 124,
+    "stable_text": "",
+    "provisional_text": "This seems sensible.",
+    "stability": "provisional",
+    "client_received_ms": 2245
+  },
+  {
+    "type": "asr_metrics",
+    "state": "completed",
+    "skipped_partials": 0,
+    "coalesced_partials": 0,
+    "inference_busy": true,
+    "client_received_ms": 2245
+  },
+  {
+    "type": "stats",
+    "frames_received": 107,
+    "rms": 0.001669,
+    "level": 0.001296,
+    "activity": false,
+    "session_elapsed_ms": 2296,
+    "client_received_ms": 2309
+  },
+  {
+    "type": "stats",
+    "frames_received": 119,
+    "rms": 0.000178,
+    "level": 0.001073,
+    "activity": false,
+    "session_elapsed_ms": 2550,
+    "client_received_ms": 2563
+  },
+  {
+    "type": "stats",
+    "frames_received": 131,
+    "rms": 0.001381,
+    "level": 0.001373,
+    "activity": false,
+    "session_elapsed_ms": 2805,
+    "client_received_ms": 2818
+  },
+  {
+    "type": "stats",
+    "frames_received": 143,
+    "rms": 0.001467,
+    "level": 0.000931,
+    "activity": false,
+    "session_elapsed_ms": 3060,
+    "client_received_ms": 3073
+  },
+  {
+    "type": "stats",
+    "frames_received": 155,
+    "rms": 0.000292,
+    "level": 0.000929,
+    "activity": false,
+    "session_elapsed_ms": 3315,
+    "client_received_ms": 3329
+  },
+  {
+    "type": "stats",
+    "frames_received": 167,
+    "rms": 0.000214,
+    "level": 0.00062,
+    "activity": false,
+    "session_elapsed_ms": 3571,
+    "client_received_ms": 3584
+  },
+  {
+    "type": "stats",
+    "frames_received": 179,
+    "rms": 0.001409,
+    "level": 0.00147,
+    "activity": false,
+    "session_elapsed_ms": 3824,
+    "client_received_ms": 3838
+  },
+  {
+    "type": "transcript_partial",
+    "session_id": "2aa3fe1e186747cba3fe832018409ebf",
+    "utterance_id": "4c902fb25c8e440692d523e6e0d3bf5a",
+    "revision": 2,
+    "text": "This seems sensible because the earth doesn't feel as if it's me.",
+    "language": "en",
+    "start_ms": 460,
+    "end_ms": 3460,
+    "is_final": false,
+    "inference_latency_ms": 152,
+    "stable_text": "This seems sensible",
+    "provisional_text": "because the earth doesn't feel as if it's me.",
+    "stability": "display_stable",
+    "client_received_ms": 3863
+  },
+  {
+    "type": "asr_metrics",
+    "state": "completed",
+    "skipped_partials": 0,
+    "coalesced_partials": 0,
+    "inference_busy": true,
+    "client_received_ms": 3863
+  },
+  {
+    "type": "translation_partial",
+    "session_id": "2aa3fe1e186747cba3fe832018409ebf",
+    "utterance_id": "4c902fb25c8e440692d523e6e0d3bf5a",
+    "source_revision": 2,
+    "revision": 1,
+    "translation_revision": 1,
+    "text": "Esto parece sensato.",
+    "source_language": "en",
+    "target_language": "es",
+    "is_final": false,
+    "model_id": "Helsinki-NLP/opus-mt-en-es",
+    "input_truncated": false,
+    "inference_latency_ms": 24,
+    "glossary_id": null,
+    "glossary_revision": null,
+    "terminology": [],
+    "terminology_applied": false,
+    "terminology_fallback": false,
+    "retrieval_latency_ms": 0,
+    "client_received_ms": 3888
+  },
+  {
+    "type": "translation_metrics",
+    "state": "completed",
+    "skipped_partials": 0,
+    "inference_busy": true,
+    "client_received_ms": 3888
+  },
+  {
+    "type": "stats",
+    "frames_received": 191,
+    "rms": 0.000261,
+    "level": 0.000527,
+    "activity": false,
+    "session_elapsed_ms": 4079,
+    "client_received_ms": 4092
+  },
+  {
+    "type": "stats",
+    "frames_received": 203,
+    "rms": 6.2e-05,
+    "level": 9.4e-05,
+    "activity": false,
+    "session_elapsed_ms": 4335,
+    "client_received_ms": 4348
+  },
+  {
+    "type": "stats",
+    "frames_received": 215,
+    "rms": 0.000553,
+    "level": 0.000898,
+    "activity": false,
+    "session_elapsed_ms": 4590,
+    "client_received_ms": 4604
+  },
+  {
+    "type": "stats",
+    "frames_received": 227,
+    "rms": 0.000105,
+    "level": 0.000259,
+    "activity": false,
+    "session_elapsed_ms": 4844,
+    "client_received_ms": 4858
+  },
+  {
+    "type": "stats",
+    "frames_received": 239,
+    "rms": 6.3e-05,
+    "level": 6e-05,
+    "activity": false,
+    "session_elapsed_ms": 5099,
+    "client_received_ms": 5112
+  },
+  {
+    "type": "stats",
+    "frames_received": 251,
+    "rms": 6.3e-05,
+    "level": 7.6e-05,
+    "activity": false,
+    "session_elapsed_ms": 5352,
+    "client_received_ms": 5365
+  },
+  {
+    "type": "transcript_partial",
+    "session_id": "2aa3fe1e186747cba3fe832018409ebf",
+    "utterance_id": "4c902fb25c8e440692d523e6e0d3bf5a",
+    "revision": 3,
+    "text": "This seems sensible because the Earth doesn't feel as if it's moving. Does it?",
+    "language": "en",
+    "start_ms": 460,
+    "end_ms": 4960,
+    "is_final": false,
+    "inference_latency_ms": 145,
+    "stable_text": "This seems sensible because the Earth doesn't feel as if it's",
+    "provisional_text": "moving. Does it?",
+    "stability": "display_stable",
+    "client_received_ms": 5449
+  },
+  {
+    "type": "asr_metrics",
+    "state": "completed",
+    "skipped_partials": 0,
+    "coalesced_partials": 0,
+    "inference_busy": true,
+    "client_received_ms": 5449
+  },
+  {
+    "type": "translation_partial",
+    "session_id": "2aa3fe1e186747cba3fe832018409ebf",
+    "utterance_id": "4c902fb25c8e440692d523e6e0d3bf5a",
+    "source_revision": 3,
+    "revision": 2,
+    "translation_revision": 2,
+    "text": "Esto parece sensato porque la Tierra no se siente como si fuera",
+    "source_language": "en",
+    "target_language": "es",
+    "is_final": false,
+    "model_id": "Helsinki-NLP/opus-mt-en-es",
+    "input_truncated": false,
+    "inference_latency_ms": 52,
+    "glossary_id": null,
+    "glossary_revision": null,
+    "terminology": [],
+    "terminology_applied": false,
+    "terminology_fallback": false,
+    "retrieval_latency_ms": 0,
+    "client_received_ms": 5502
+  },
+  {
+    "type": "translation_metrics",
+    "state": "completed",
+    "skipped_partials": 0,
+    "inference_busy": true,
+    "client_received_ms": 5502
+  },
+  {
+    "type": "stats",
+    "frames_received": 263,
+    "rms": 9.1e-05,
+    "level": 0.000185,
+    "activity": false,
+    "session_elapsed_ms": 5605,
+    "client_received_ms": 5618
+  },
+  {
+    "type": "stats",
+    "frames_received": 275,
+    "rms": 4.1e-05,
+    "level": 6.3e-05,
+    "activity": false,
+    "session_elapsed_ms": 5859,
+    "client_received_ms": 5873
+  },
+  {
+    "type": "stats",
+    "frames_received": 287,
+    "rms": 0.0,
+    "level": 7e-06,
+    "activity": false,
+    "session_elapsed_ms": 6114,
+    "client_received_ms": 6128
+  },
+  {
+    "type": "stats",
+    "frames_received": 299,
+    "rms": 0.0,
+    "level": 0.0,
+    "activity": false,
+    "session_elapsed_ms": 6367,
+    "client_received_ms": 6380
+  },
+  {
+    "type": "speech_segment_ended",
+    "session_id": "2aa3fe1e186747cba3fe832018409ebf",
+    "utterance_id": "4c902fb25c8e440692d523e6e0d3bf5a",
+    "start_ms": 460,
+    "end_ms": 6020,
+    "reason": "silence",
+    "client_received_ms": 6423
+  },
+  {
+    "type": "transcript_final",
+    "session_id": "2aa3fe1e186747cba3fe832018409ebf",
+    "utterance_id": "4c902fb25c8e440692d523e6e0d3bf5a",
+    "revision": 4,
+    "text": "This seems sensible because the Earth doesn't feel as if it's moving, does it?",
+    "language": "en",
+    "start_ms": 460,
+    "end_ms": 6020,
+    "is_final": true,
+    "inference_latency_ms": 197,
+    "stable_text": "This seems sensible because the Earth doesn't feel as if it's moving, does it?",
+    "provisional_text": "",
+    "stability": "final",
+    "client_received_ms": 6620
+  },
+  {
+    "type": "asr_metrics",
+    "state": "completed",
+    "skipped_partials": 0,
+    "coalesced_partials": 0,
+    "inference_busy": true,
+    "client_received_ms": 6620
+  },
+  {
+    "type": "stats",
+    "frames_received": 311,
+    "rms": 0.0,
+    "level": 0.0,
+    "activity": false,
+    "session_elapsed_ms": 6622,
+    "client_received_ms": 6635
+  },
+  {
+    "type": "translation_final",
+    "session_id": "2aa3fe1e186747cba3fe832018409ebf",
+    "utterance_id": "4c902fb25c8e440692d523e6e0d3bf5a",
+    "source_revision": 4,
+    "revision": 3,
+    "translation_revision": 3,
+    "text": "Esto parece sensato porque la Tierra no se siente como si se estuviera moviendo, ¿verdad?",
+    "source_language": "en",
+    "target_language": "es",
+    "is_final": true,
+    "model_id": "Helsinki-NLP/opus-mt-en-es",
+    "input_truncated": false,
+    "inference_latency_ms": 87,
+    "glossary_id": null,
+    "glossary_revision": null,
+    "terminology": [],
+    "terminology_applied": false,
+    "terminology_fallback": false,
+    "retrieval_latency_ms": 0,
+    "client_received_ms": 6707
+  },
+  {
+    "type": "translation_metrics",
+    "state": "completed",
+    "skipped_partials": 0,
+    "inference_busy": true,
+    "client_received_ms": 6707
+  },
+  {
+    "type": "tts_model_loading",
+    "language": "es",
+    "model_state": "unloaded",
+    "client_received_ms": 6707
+  },
+  {
+    "type": "synthesis_started",
+    "session_id": "2aa3fe1e186747cba3fe832018409ebf",
+    "utterance_id": "4c902fb25c8e440692d523e6e0d3bf5a",
+    "translation_revision": 3,
+    "voice_id": "es_ES-davefx-medium",
+    "target_language": "es",
+    "client_received_ms": 6707
+  },
+  {
+    "type": "tts_ready",
+    "language": "es",
+    "model_state": "ready",
+    "voice_id": "es_ES-davefx-medium",
+    "client_received_ms": 11750
+  },
+  {
+    "type": "tts_audio_metadata",
+    "session_id": "2aa3fe1e186747cba3fe832018409ebf",
+    "utterance_id": "4c902fb25c8e440692d523e6e0d3bf5a",
+    "translation_revision": 3,
+    "voice_id": "es_ES-davefx-medium",
+    "target_language": "es",
+    "encoding": "pcm_s16le",
+    "sample_rate_hz": 22050,
+    "channels": 1,
+    "sample_width_bytes": 2,
+    "sample_count": 93440,
+    "duration_ms": 4238,
+    "chunk_count": 6,
+    "synthesis_latency_ms": 5042,
+    "client_received_ms": 11750
+  },
+  {
+    "type": "tts_audio_chunk",
+    "session_id": "2aa3fe1e186747cba3fe832018409ebf",
+    "utterance_id": "4c902fb25c8e440692d523e6e0d3bf5a",
+    "sequence": 0,
+    "byte_length": 32000,
+    "final": false,
+    "client_received_ms": 11750
+  },
+  {
+    "type": "tts_audio_chunk",
+    "session_id": "2aa3fe1e186747cba3fe832018409ebf",
+    "utterance_id": "4c902fb25c8e440692d523e6e0d3bf5a",
+    "sequence": 1,
+    "byte_length": 32000,
+    "final": false,
+    "client_received_ms": 11752
+  },
+  {
+    "type": "tts_audio_chunk",
+    "session_id": "2aa3fe1e186747cba3fe832018409ebf",
+    "utterance_id": "4c902fb25c8e440692d523e6e0d3bf5a",
+    "sequence": 2,
+    "byte_length": 32000,
+    "final": false,
+    "client_received_ms": 11753
+  },
+  {
+    "type": "tts_audio_chunk",
+    "session_id": "2aa3fe1e186747cba3fe832018409ebf",
+    "utterance_id": "4c902fb25c8e440692d523e6e0d3bf5a",
+    "sequence": 3,
+    "byte_length": 32000,
+    "final": false,
+    "client_received_ms": 11754
+  },
+  {
+    "type": "tts_audio_chunk",
+    "session_id": "2aa3fe1e186747cba3fe832018409ebf",
+    "utterance_id": "4c902fb25c8e440692d523e6e0d3bf5a",
+    "sequence": 4,
+    "byte_length": 32000,
+    "final": false,
+    "client_received_ms": 11755
+  },
+  {
+    "type": "tts_audio_chunk",
+    "session_id": "2aa3fe1e186747cba3fe832018409ebf",
+    "utterance_id": "4c902fb25c8e440692d523e6e0d3bf5a",
+    "sequence": 5,
+    "byte_length": 26880,
+    "final": true,
+    "client_received_ms": 11756
+  },
+  {
+    "type": "synthesis_completed",
+    "session_id": "2aa3fe1e186747cba3fe832018409ebf",
+    "utterance_id": "4c902fb25c8e440692d523e6e0d3bf5a",
+    "translation_revision": 3,
+    "synthesis_latency_ms": 5042,
+    "audio_duration_ms": 4238,
+    "audio_bytes": 186880,
+    "client_received_ms": 11757
+  },
+  {
+    "type": "tts_metrics",
+    "state": "completed",
+    "inference_busy": true,
+    "client_received_ms": 11757
+  },
+  {
+    "type": "stopped",
+    "frames_received": 312,
+    "client_received_ms": 11757
+  }
+]

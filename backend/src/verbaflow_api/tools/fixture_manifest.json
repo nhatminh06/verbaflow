@@ -1,0 +1,28 @@
+{
+  "dataset": "podscripter-project/test-fixtures",
+  "revision": "6e1c1eced6e68bb35b1f1d89c56478229201a2f7",
+  "upstream": "Google FLEURS",
+  "upstream_url": "https://huggingface.co/datasets/google/fleurs",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Conneau et al., FLEURS: Few-shot Learning Evaluation of Universal Representations of Speech, 2022.",
+  "modifications": "Extracted from FLEURS test archives and re-encoded by podscripter-project as 16 kHz mono signed-16-bit WAV without trimming.",
+  "fixtures": [
+    {
+      "file": "english.wav",
+      "language": "en",
+      "source_id": "en_us test utterance 3529855487992513201",
+      "reference": "This seems sensible, because the Earth doesn't feel as if it's moving, does it?",
+      "duration_seconds": 5.64,
+      "sha256": "b15246f0a22a7de701f6a6abd331edc7817ddd8795f3911af5e1c1d51cc77784"
+    },
+    {
+      "file": "spanish.wav",
+      "language": "es",
+      "source_id": "es_419 test utterance 4963359825952343829",
+      "reference": "Construimos nuestras casas a partir de las plantas y con ellas también fabricamos ropa. La mayoría de los alimentos que ingerimos son plantas. Sin ellas, los animales no sobrevivirían.",
+      "duration_seconds": 13.44,
+      "sha256": "3561bf2221222a0b3a0e3b13810c6caa2399bc1112207714d4a0003867213c2c"
+    }
+  ]
+}

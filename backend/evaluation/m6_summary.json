@@ -1,0 +1,76 @@
+{
+  "method": "paced 20 ms WebSocket replay; client monotonic receive timestamps",
+  "samples": [
+    {
+      "fixture": "english.wav",
+      "audio_duration_ms": 5640,
+      "final_text": "This seems sensible because the Earth doesn't feel as if it's moving, does it?",
+      "wer": 0.0,
+      "cer": 0.0,
+      "partial_revisions": 3,
+      "stable_updates": 2,
+      "time_to_first_hypothesis_ms": 1184,
+      "time_to_first_stable_ms": 2802,
+      "speech_end_to_final_ms": 197,
+      "final_to_translation_ms": 87,
+      "final_to_audio_ms": 5137,
+      "tts_rtf": 1.189712128362435,
+      "translation_revisions": 3,
+      "tts_revision": 3,
+      "final_translation_revision": 3,
+      "asr_coalesced": 0
+    },
+    {
+      "fixture": "spanish.wav",
+      "audio_duration_ms": 13440,
+      "final_text": "Contruyimos nuestras casas a partir de las plantas y con ellas también fabricamos ropa. La mayoría de los alimentos que ingenimos son plantas. Sin ellas, los animales no sobreviirían.",
+      "wer": 0.10344827586206896,
+      "cer": 0.022222222222222223,
+      "partial_revisions": 9,
+      "stable_updates": 7,
+      "time_to_first_hypothesis_ms": 2027,
+      "time_to_first_stable_ms": 4564,
+      "speech_end_to_final_ms": 209,
+      "final_to_translation_ms": 124,
+      "final_to_audio_ms": 5168,
+      "tts_rtf": 0.5960900473933649,
+      "translation_revisions": 8,
+      "tts_revision": 8,
+      "final_translation_revision": 8,
+      "asr_coalesced": 0
+    }
+  ],
+  "latency_ms": {
+    "time_to_first_hypothesis_ms": {
+      "n": 2,
+      "p50": 1605.5,
+      "p95": 2027.0
+    },
+    "time_to_first_stable_ms": {
+      "n": 2,
+      "p50": 3683.0,
+      "p95": 4564.0
+    },
+    "speech_end_to_final_ms": {
+      "n": 2,
+      "p50": 203.0,
+      "p95": 209.0
+    },
+    "final_to_translation_ms": {
+      "n": 2,
+      "p50": 105.5,
+      "p95": 124.0
+    },
+    "final_to_audio_ms": {
+      "n": 2,
+      "p50": 5152.5,
+      "p95": 5168.0
+    }
+  },
+  "comparison": {
+    "baseline_a": "raw first hypothesis; final-only translation",
+    "experiment_b": "two-hypothesis word-level local agreement",
+    "experiment_c": "same stabilization plus bounded coalescing; no coalescing triggered on these paced samples",
+    "experiment_d": "opt-in provisional translation; full result replaceable and never sent to TTS"
+  }
+}

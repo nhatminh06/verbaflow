@@ -1,0 +1,247 @@
+{
+  "dataset": "sacreBLEU wmt13",
+  "dataset_citation": "@InProceedings{bojar-EtAl:2013:WMT,\n  author    = {Bojar, Ond\\v{r}ej  and  Buck, Christian  and  Callison-Burch, Chris  and  Federmann, Christian  and  Haddow, Barry  and  Koehn, Philipp  and  Monz, Christof  and  Post, Matt  and  Soricut, Radu  and  Specia, Lucia},\n  title     = {Findings of the 2013 {Workshop on Statistical Machine Translation}},\n  booktitle = {Proceedings of the Eighth Workshop on Statistical Machine Translation},\n  month     = {August},\n  year      = {2013},\n  address   = {Sofia, Bulgaria},\n  publisher = {Association for Computational Linguistics},\n  pages     = {1--44},\n  url       = {http://www.aclweb.org/anthology/W13-2201}\n}",
+  "direction": "en-es",
+  "sample_selection": {
+    "method": "sorted seeded sample without replacement",
+    "seed": 20261108,
+    "count": 25,
+    "indexes": [
+      0,
+      2,
+      60,
+      332,
+      337,
+      447,
+      913,
+      1079,
+      1217,
+      1221,
+      1340,
+      1529,
+      1534,
+      1579,
+      1653,
+      1739,
+      1741,
+      1845,
+      1913,
+      2247,
+      2270,
+      2737,
+      2744,
+      2830,
+      2866
+    ]
+  },
+  "model_id": "Helsinki-NLP/opus-mt-en-es",
+  "model_revision": "5bc4493d463cf000c1f0b50f8d56886a392ed4ab",
+  "decoding": {
+    "num_beams": 1,
+    "max_input_tokens": 512,
+    "max_output_tokens": 512
+  },
+  "successful_samples": 25,
+  "failures": [],
+  "bleu": {
+    "score": 44.043510866990125,
+    "signature": "BLEU = 44.04 72.9/52.1/39.6/30.8 (BP = 0.950 ratio = 0.951 hyp_len = 601 ref_len = 632)"
+  },
+  "chrf": {
+    "score": 66.8151923086146,
+    "signature": "chrF2 = 66.82"
+  },
+  "latency_ms": {
+    "median": 124.30308401235379,
+    "p95": 203.34545799414627,
+    "all": [
+      1598.7956669996493,
+      145.4587499902118,
+      114.18004200095311,
+      40.29733402421698,
+      29.33237500838004,
+      141.21487498050556,
+      40.36450001876801,
+      77.48366700252518,
+      166.05970801902004,
+      166.461042012088,
+      84.10845798789524,
+      150.3581670112908,
+      109.16387499310076,
+      150.71154199540615,
+      150.61137502198108,
+      36.42041701823473,
+      124.30308401235379,
+      69.02687501860783,
+      168.93899999558926,
+      36.517541971988976,
+      100.32562501146458,
+      140.95712499693036,
+      203.34545799414627,
+      137.64912498299964,
+      66.29341602092609
+    ]
+  },
+  "elapsed_seconds": 4.248396542010596,
+  "throughput_samples_per_second": 5.8845730978230435,
+  "peak_rss_platform_units": 758693888,
+  "environment": {
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "python": "3.12.16",
+    "torch": "2.15.0",
+    "transformers": "4.57.6",
+    "sacrebleu": "2.6.0"
+  },
+  "examples": [
+    {
+      "index": 0,
+      "source": "A Republican strategy to counter the re-election of Obama",
+      "reference": "Una estrategia republicana para obstaculizar la reelección de Obama",
+      "hypothesis": "Una estrategia republicana para contrarrestar la reelección de Obama"
+    },
+    {
+      "index": 2,
+      "source": "However, the Brennan Centre considers this a myth, stating that electoral fraud is rarer in the United States than the number of people killed by lightning.",
+      "reference": "Ahora bien, el Centro Brennan considera esto último un mito y afirma que el fraude electoral es menos frecuente en los Estados Unidos que el número de personas que mueren a causa de la caída de un rayo.",
+      "hypothesis": "Sin embargo, el Centro Brennan considera que esto es un mito, afirmando que el fraude electoral es más raro en los Estados Unidos que el número de personas muertas por rayos."
+    },
+    {
+      "index": 60,
+      "source": "I therefore recommend the test from age 50, or 40 if you have a direct relative who previously had prostate cancer.",
+      "reference": "Recomiendo, por tanto, el test a partir de los 50 años, o a partir de los 40 años si tu padre ha sufrido cáncer de próstata.",
+      "hypothesis": "Por lo tanto, recomiendo la prueba a partir de los 50 años, o 40 si usted tiene un pariente directo que tenía anteriormente cáncer de próstata."
+    },
+    {
+      "index": 332,
+      "source": "I saw some things there and came out stronger.",
+      "reference": "Vi cosas ahí y salí reforzado.",
+      "hypothesis": "Vi algunas cosas allí y salí más fuerte."
+    },
+    {
+      "index": 337,
+      "source": "He has the results he wanted.",
+      "reference": "Está obteniendo resultados.",
+      "hypothesis": "Tiene los resultados que quería."
+    },
+    {
+      "index": 447,
+      "source": "A much more modest budget would contribute to improving local living conditions, which are very hard in these valleys often located over 2,000 metres above sea level.",
+      "reference": "Un presupuesto más bien modesto contribuirá a la mejora de las condiciones de vida locales, muy duras en esos valles situados a menudo a más de 2.000 metros de altura.",
+      "hypothesis": "Un presupuesto mucho más modesto contribuiría a mejorar las condiciones de vida locales, que son muy difíciles en estos valles a menudo situados a más de 2.000 metros sobre el nivel del mar."
+    },
+    {
+      "index": 913,
+      "source": "This is the culture I'm for.",
+      "reference": "Yo estoy a favor de esta cultura.",
+      "hypothesis": "Esta es la cultura para la que estoy."
+    },
+    {
+      "index": 1079,
+      "source": "Due to the existing snow and subsequent drop in temperature, certain roads may be icy.",
+      "reference": "Después de la nevada y del posterior descenso de las temperaturas, algunas vías también podrían estar cubiertas de hielo.",
+      "hypothesis": "Debido a la nieve existente y la posterior caída de temperatura, algunas carreteras pueden estar heladas."
+    },
+    {
+      "index": 1217,
+      "source": "Further work devoted to astronautics appeared in the Polish Press after the War thanks to the Polish Astronautics Company (Polskie Towarzystwo Astronautyczne).",
+      "reference": "Otros estudios dedicados a la cosmonáutica aparecieron en la prensa polaca después de la guerra gracias al trabajo de la Sociedad Polaca de Astronáutica (Polskie Towarzystwo Astronautyczne).",
+      "hypothesis": "Más trabajo dedicado a la astronáutica apareció en la prensa polaca después de la guerra gracias a la Compañía Polaca de Astronáutica (Polskie Towarzystwo Astronautyczne)."
+    },
+    {
+      "index": 1221,
+      "source": "From the beginning of 1956, the Polish Astronautics Company (PTA) sought entry to the International Astronautics Federation (est. 1951) and by autumn the PTA was already a full member.",
+      "reference": "Desde principios de 1956 la Sociedad Polaca de Astronáutica (PTA) aspiraba a formar parte de la Federación Internacional de Astronáutica (fundada en 1951) y en otoño de ese mismo año la PTA se convirtió en miembro pleno.",
+      "hypothesis": "Desde principios de 1956, la Compañía Polaca de Astronáutica (PTA) buscó entrar en la Federación Internacional de Astronáutica (est. 1951) y en otoño la PTA ya era miembro de pleno derecho."
+    },
+    {
+      "index": 1340,
+      "source": "The incarcerated diplomats were finally released after 444 days, following negotiations mediated by the Algerian government.",
+      "reference": "Los diplomáticos encarcelados fueron liberados 444 días después de la intervención negociadora del gobierno de Argelia.",
+      "hypothesis": "Los diplomáticos encarcelados fueron finalmente liberados después de 444 días, tras negociaciones mediadas por el gobierno argelino."
+    },
+    {
+      "index": 1529,
+      "source": "The interior of the Bücherberg is cleverly used: in the centre there are offices, an Internet library, a chess club, an environmental centre and the central technical support room.",
+      "reference": "El interior de la montaña está muy bien aprovechado: en el medio se encuentran las oficinas, la biblioteca de Internet, el club de ajedrez, el centro de educación ambiental y la sala de mantenimiento.",
+      "hypothesis": "El interior del Bücherberg es inteligentemente utilizado: en el centro hay oficinas, una biblioteca de Internet, un club de ajedrez, un centro medioambiental y la sala central de apoyo técnico."
+    },
+    {
+      "index": 1534,
+      "source": "And thus one day we stumbled across a suitable waste product used in agriculture, on a Frisian farm.",
+      "reference": "Y así es como un día, en una explotación agrícola frisia, nos topamos con el subproducto adecuado procedente de la agricultura.",
+      "hypothesis": "Y así un día nos topamos con un producto de desecho adecuado utilizado en la agricultura, en una granja frisiana."
+    },
+    {
+      "index": 1579,
+      "source": "That is because it has just reorganised its foreign policy, indeed moving away from a policy that was, so to speak, managed by the USA, in favour of a German foreign policy.",
+      "reference": "Esto se debe a que en estos momentos está reorientando su política exterior, alejándose de una política liderada, por así decirlo, por los Estados Unidos y centrándose en una política exterior alemana.",
+      "hypothesis": "Esto se debe a que acaba de reorganizar su política exterior, alejándose de una política que, por así decirlo, fue administrada por los Estados Unidos, a favor de una política exterior alemana."
+    },
+    {
+      "index": 1653,
+      "source": "According to information from market research company CLSA, with a volume of 15 billion euros annually, China is the third largest market for luxury items, and the fastest growing.",
+      "reference": "Según datos de la empresa de análisis de mercado CLSA, con un volumen de 15.000 millones de euros al año China es, en tamaño, el tercer mercado de artículos de lujo y el que crece a mayor ritmo.",
+      "hypothesis": "Según información de la empresa de investigación de mercado CLSA, con un volumen de 15.000 millones de euros anuales, China es el tercer mercado más grande para artículos de lujo y el de mayor crecimiento."
+    },
+    {
+      "index": 1739,
+      "source": "Who are the main affected groups?",
+      "reference": "¿Cuáles son los principales grupos de afectados?",
+      "hypothesis": "¿Quiénes son los principales grupos afectados?"
+    },
+    {
+      "index": 1741,
+      "source": "The Robert Koch Institute understands that at least four in five of all syphilis cases reported in Germany are transmitted by means of sexual contact between men.",
+      "reference": "El Instituto Robert Koch parte de la base de que al menos cuatro de cada cinco casos de sífilis registrados en Alemania tienen su origen en un contacto sexual entre hombres.",
+      "hypothesis": "El Instituto Robert Koch entiende que al menos cuatro de cada cinco casos de sífilis reportados en Alemania se transmiten por medio del contacto sexual entre hombres."
+    },
+    {
+      "index": 1845,
+      "source": "The Hobby Eberly telescope in Texas also has a fixed angle of inclination.",
+      "reference": "El telescopio Hobby-Eberly en Tejas también tiene un ángulo de elevación fijo.",
+      "hypothesis": "El telescopio Hobby Eberly en Texas también tiene un ángulo fijo de inclinación."
+    },
+    {
+      "index": 1913,
+      "source": "Or is it the traditional way of life that keeps the people young? In Cengemiran, a tiny settlement not far from the town of Lerik, lives Rubaba Mirzayeva.",
+      "reference": "¿O quizá sea la forma de vida natural la que mantiene a la gente joven? En Cengemiran, un pequeño asentamiento no lejos de la ciudad de Lerik vive Rubaba Mirzayeva.",
+      "hypothesis": "¿O es la forma de vida tradicional que mantiene a la gente joven? En Cengemiran, un pequeño asentamiento no lejos de la ciudad de Lerik, vive Rubaba Mirzayeva."
+    },
+    {
+      "index": 2247,
+      "source": "Both sides need prodding by outsiders",
+      "reference": "Ambos bandos necesitan un empujón de personas ajenas al conflicto.",
+      "hypothesis": "Ambas partes necesitan ser empujadas por extraños"
+    },
+    {
+      "index": 2270,
+      "source": "\"There will be serious unintended consequences from the legislation,\" said Scott McIntyre of British American Tobacco Australia.",
+      "reference": "\"La legislación acarreará graves consecuencias involuntarias\", dijo Scott McIntyre, de la British American Tobacco, en Australia.",
+      "hypothesis": "\"La legislación tendrá graves consecuencias no deseadas\", dijo Scott McIntyre, de British American Tobacco Australia."
+    },
+    {
+      "index": 2737,
+      "source": "Argentina, Bolivia, Colombia, Ecuador, Peru, Brazil, Uruguay, Venezuela, Chile, Guyana, Surinam and Paraguay make up UNASUR, although the latter is currently suspended.",
+      "reference": "Argentina, Bolivia, Colombia, Ecuador, Perú, Brasil, Uruguay, Venezuela, Chile, Guyana, Surinam y Paraguay integran UNASUR, aunque el último país se encuentra suspendido.",
+      "hypothesis": "Argentina, Bolivia, Colombia, Ecuador, Perú, Brasil, Uruguay, Venezuela, Chile, Guyana, Surinam y Paraguay conforman UNASUR, aunque éste está actualmente suspendido."
+    },
+    {
+      "index": 2744,
+      "source": "The Ecuadorian President was also in favour of the restructuring of the Organisation of American States (OAS) under the premise of reducing the influence of the Anglo-Saxon states and taking into account those who have signed the Pact of San José on human rights.",
+      "reference": "El presidente ecuatoriano se mostró, además, a favor de la recomposición de la Organización de Estados Americanos (OEA) bajo la premisa de rebajar la influencia de los estados anglosajones y tener en cuenta a los que han firmado el pacto de San José sobre los derechos humanos.",
+      "hypothesis": "El Presidente ecuatoriano también se mostró a favor de la reestructuración de la Organización de los Estados Americanos (OEA) bajo la premisa de reducir la influencia de los Estados anglosajones y teniendo en cuenta a los que han firmado el Pacto de San José sobre derechos humanos."
+    },
+    {
+      "index": 2830,
+      "source": "However, the decision opens the door for the leading glass manufacturer in Mexico to appeal to the Supreme Court of the United States, claiming three inconsistencies.",
+      "reference": "Sin embargo, la resolución le abre la puerta a la principal fabricante de vidrio en México para acudir a la Corte Suprema de los Estados Unidos, alegando tres inconsistencias.",
+      "hypothesis": "Sin embargo, la decisión abre la puerta para que el fabricante líder de vidrio en México apele ante la Corte Suprema de los Estados Unidos, alegando tres inconsistencias."
+    },
+    {
+      "index": 2866,
+      "source": "Hector \"Hetin\" Reyes: \"Basketball has been my life\"",
+      "reference": "Héctor \"Hetin\" Reyes: \"El baloncesto ha sido mi vida\"",
+      "hypothesis": "Hector \"Hetin\" Reyes: \"El baloncesto ha sido mi vida\""
+    }
+  ]
+}

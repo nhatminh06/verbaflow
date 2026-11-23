@@ -1,0 +1,12 @@
+.terminology-toggle{display:flex;gap:8px;align-items:center;min-height:54px;color:#cad3cd;font-size:13px}.glossary-card{margin:26px 0;padding:34px;border:1px solid #ffffff18;border-radius:14px;background:#0e1310}.glossary-card h2{margin:7px 0 24px}.glossary-card button{min-height:40px;padding:0 14px;background:#171d19;color:#e9eee8;border:1px solid #ffffff18}.glossary-toolbar,.entry-form{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}.glossary-toolbar label,.entry-form label{display:flex;flex-direction:column;gap:6px;color:#8ea397;font:11px DM Mono,monospace}.glossary-toolbar input,.glossary-toolbar select,.entry-form input,.entry-form select{min-height:42px;padding:0 10px;color:#e9eee8;background:#171d19;border:1px solid #ffffff26;border-radius:7px}.import-button input{padding:8px}.glossary-summary{display:flex;gap:14px;align-items:center;padding:14px;background:#111713}.glossary-summary span{margin-right:auto;color:#8ea397}.entry-list{display:grid;gap:8px;max-height:380px;overflow:auto}.entry-list article{display:grid;grid-template-columns:1.3fr 1.3fr auto auto;gap:12px;align-items:center;padding:12px 14px;border:1px solid #ffffff12;border-radius:8px}.entry-list article div{display:flex;flex-direction:column;gap:4px}.entry-list article span,.term-evidence{color:#8ea397;font:11px DM Mono,monospace}.entry-list article p{margin:0}.term-evidence{margin:12px 0;padding:10px;background:#0a0e0c;border-radius:7px}.term-evidence summary{cursor:pointer;color:#70ed98}.term-evidence p{font-size:11px;margin:8px 0}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid #70ed98;outline-offset:2px}@media(max-width:760px){.glossary-toolbar,.entry-form{grid-template-columns:1fr}.glossary-summary{align-items:flex-start;flex-wrap:wrap}.glossary-summary span{width:100%}.entry-list article{grid-template-columns:1fr 1fr}.entry-list article div,.entry-list article p{grid-column:1/-1}}
+
+@media (max-width: 480px) {
+  .glossary-toolbar > label,
+  .glossary-toolbar input,
+  .glossary-toolbar select { min-width: 0; width: 100%; max-width: 100%; }
+  .glossary-card .card-heading button { align-self: flex-start; }
+  .glossary-summary { overflow-wrap: anywhere; }
+  .entry-list article { grid-template-columns: 1fr; overflow-wrap: anywhere; }
+  .entry-list article div,
+  .entry-list article p { grid-column: 1; }
+}

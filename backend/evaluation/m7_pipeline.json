@@ -1,0 +1,617 @@
+{
+  "schema_version": 1,
+  "manifest": {
+    "dataset": "podscripter-project/test-fixtures",
+    "dataset_revision": "6e1c1eced6e68bb35b1f1d89c56478229201a2f7",
+    "metadata_repository": "algernon725/podscripter",
+    "metadata_revision": "c1a8c06925b8a3a32cf87973d59c7301be4a53af",
+    "selection": "all pinned short EN/ES single-speaker plus one EN conversation fixture",
+    "fixtures": [
+      {
+        "file": "ami_en2001b_1993_2020.wav",
+        "language": "en",
+        "reference": "Um and what well, what score would a word get that just occurs once in all the corpus for example? Probably one point zero is very high information value. Even though there are all the other same topics where it doesn't occur? Yeah, 'cause this would Yeah, in in a sense I mean this is a bit like the what like document frequency over total frequency.",
+        "duration_seconds": 25.85,
+        "sha256": "ed3119d1f1e44b77903f1d1ccff7973dc8183171643a59b98dcb03be66058ca3",
+        "source": "AMI Meeting Corpus, meeting EN2001b (Mix-Headset), speakers A + B",
+        "license": "CC-BY-4.0"
+      },
+      {
+        "file": "fleurs_en_test_18066939864018796519.wav",
+        "language": "en",
+        "reference": "Popular sports include football, basketball, volleyball, water-polo, fencing, rugby, cycling, ice hockey, roller hockey and F1 motor racing.",
+        "duration_seconds": 10.38,
+        "sha256": "301144a89f2b3dd2d19db16b5aacb7b57332d8c08ce06451cb3b88b4f006f83e",
+        "source": "FLEURS en_us test set (utterance 18066939864018796519, sentence id 1832, female speaker)",
+        "license": "CC-BY-4.0"
+      },
+      {
+        "file": "fleurs_en_test_3529855487992513201.wav",
+        "language": "en",
+        "reference": "This seems sensible, because the Earth doesn't feel as if it's moving, does it?",
+        "duration_seconds": 5.64,
+        "sha256": "b15246f0a22a7de701f6a6abd331edc7817ddd8795f3911af5e1c1d51cc77784",
+        "source": "FLEURS en_us test set (utterance 3529855487992513201, sentence id 1770, female speaker)",
+        "license": "CC-BY-4.0"
+      },
+      {
+        "file": "fleurs_en_test_8173060820032255320.wav",
+        "language": "en",
+        "reference": "Police superintendent Chandra Shekhar Solanki said the accused appeared in court with covered faces.",
+        "duration_seconds": 9.14,
+        "sha256": "1d528a219e6da143fb2656830c43fb39af081d555737191d0f295a65bfc49788",
+        "source": "FLEURS en_us test set (utterance 8173060820032255320, sentence id 1669, male speaker)",
+        "license": "CC-BY-4.0"
+      },
+      {
+        "file": "librispeech_test_clean_1089_134686_0000.wav",
+        "language": "en",
+        "reference": "He hoped there would be stew for dinner, turnips and carrots and bruised potatoes and fat mutton pieces to be ladled out in thick peppered flour fattened sauce.",
+        "duration_seconds": 10.44,
+        "sha256": "0b1785dba56f22af426ccb25d318f7e103558fd40e1c3ab064b455dba2afae12",
+        "source": "LibriSpeech test-clean (speaker 1089, chapter 134686, utterance 0000)",
+        "license": "CC-BY-4.0"
+      },
+      {
+        "file": "librispeech_test_clean_1221_135767_0010.wav",
+        "language": "en",
+        "reference": "She screamed and shouted, too, with a terrific volume of sound, which doubtless caused the hearts of the fugitives to quake within them.",
+        "duration_seconds": 8.2,
+        "sha256": "08c932d132f7a1293cb8675f2589c01f1738fde12e2ece03850cbace19a92008",
+        "source": "LibriSpeech test-clean (speaker 1221, chapter 135767, utterance 0010)",
+        "license": "CC-BY-4.0"
+      },
+      {
+        "file": "librispeech_test_clean_1284_1180_0010.wav",
+        "language": "en",
+        "reference": "Unc knocked at the door of the house, and a chubby, pleasant-faced woman dressed all in blue opened it and greeted the visitors with a smile.",
+        "duration_seconds": 8.635,
+        "sha256": "ebf4334cbb248708d3a57cf1d910ce83fd816498936aa6c8ba867e11912752bb",
+        "source": "LibriSpeech test-clean (speaker 1284, chapter 1180, utterance 0010)",
+        "license": "CC-BY-4.0"
+      },
+      {
+        "file": "librispeech_test_clean_260_123440_0004.wav",
+        "language": "en",
+        "reference": "Alice took up the fan and gloves, and as the hall was very hot, she kept fanning herself all the time she went on talking. Dear, dear, how queer everything is to-day!",
+        "duration_seconds": 12.02,
+        "sha256": "b705182467706b101089465062b82f3086ba99dc77d52ae7aabd6c58b8ba6bcb",
+        "source": "LibriSpeech test-clean (speaker 260, chapter 123440, utterance 0004)",
+        "license": "CC-BY-4.0"
+      },
+      {
+        "file": "fleurs_es_419_test_10931675615482490825.wav",
+        "language": "es",
+        "reference": "Los equipos de rescate antincendios lograron extinguir el fuego a las 11:35 p. m.",
+        "duration_seconds": 8.64,
+        "sha256": "d40453a7e4191ad0e6d60522fd756a3de8248bc35602843342fbf4bf7501abaa",
+        "source": "FLEURS es_419 test set (utterance 10931675615482490825, sentence id 1748, female speaker)",
+        "license": "CC-BY-4.0"
+      },
+      {
+        "file": "fleurs_es_419_test_4963359825952343829.wav",
+        "language": "es",
+        "reference": "Construimos nuestras casas a partir de las plantas y con ellas también fabricamos ropa. La mayoría de los alimentos que ingerimos son plantas. Sin ellas, los animales no sobrevivirían.",
+        "duration_seconds": 13.44,
+        "sha256": "3561bf2221222a0b3a0e3b13810c6caa2399bc1112207714d4a0003867213c2c",
+        "source": "FLEURS es_419 test set (utterance 4963359825952343829, sentence id 1942, male speaker)",
+        "license": "CC-BY-4.0"
+      },
+      {
+        "file": "fleurs_es_419_test_5047945814639237534.wav",
+        "language": "es",
+        "reference": "Durante esta fase de la historia de Europa, la iglesia católica, que había acumulado riqueza y poder, fue cuestionada.",
+        "duration_seconds": 9.12,
+        "sha256": "1479876f80f8ba7c60cdd701e129a5f9826b3c6832f23571147867ba1ff1a214",
+        "source": "FLEURS es_419 test set (utterance 5047945814639237534, sentence id 1991, male speaker)",
+        "license": "CC-BY-4.0"
+      },
+      {
+        "file": "fleurs_es_419_test_7285658688146080595.wav",
+        "language": "es",
+        "reference": "Esto parece tener sentido, ya que en la Tierra no se percibe su movimiento, ¿cierto?",
+        "duration_seconds": 7.68,
+        "sha256": "9dc159a02ad706936a0af3a69f78a5afb37686e27e8e05ceecdabcd8e31185e2",
+        "source": "FLEURS es_419 test set (utterance 7285658688146080595, sentence id 1770, female speaker)",
+        "license": "CC-BY-4.0"
+      },
+      {
+        "file": "mls_es_test_10667_6706_000001.wav",
+        "language": "es",
+        "reference": "Ahora bien, en medio de esta felicidad sucedió que una tarde de lluvia salió por fin el sol después de cinco días de temporal, y Pedrito se puso a volar gritando: ¡qué lindo día, lorito!",
+        "duration_seconds": 12.79,
+        "sha256": "377fa17cb6df76bd682e5f6335f42871a951bbce7accc8da681dbd53a20a9db2",
+        "source": "MLS Spanish test split (speaker 10667, book 6706, utterance 000001)",
+        "license": "CC-BY-4.0"
+      },
+      {
+        "file": "mls_es_test_3471_1378_000006.wav",
+        "language": "es",
+        "reference": "Señor, un caudaloso río dividía dos términos de un mismo señorío, y esté vuestra merced atento, porque el caso es de importancia y algo dificultoso.",
+        "duration_seconds": 11.45,
+        "sha256": "ee5282192aa1e4c8eee33ee2b7bf11a6610f00e4c45eb09f8c7b91f11d3293b0",
+        "source": "MLS Spanish test split (speaker 3471, book 1378, utterance 000006)",
+        "license": "CC-BY-4.0"
+      },
+      {
+        "file": "mls_es_test_8585_7405_000003.wav",
+        "language": "es",
+        "reference": "Pues si es Cosme, exclamó Damián, no se da poco tono en coche y todo, como si fuera un personaje.",
+        "duration_seconds": 10.93,
+        "sha256": "4a7716907f5773f288f1033b903915137ad7f66d44b9600af550981b1ab4164f",
+        "source": "MLS Spanish test split (speaker 8585, book 7405, utterance 000003)",
+        "license": "CC-BY-4.0"
+      }
+    ]
+  },
+  "sample_count": 15,
+  "models": {
+    "asr": "tiny",
+    "translation_en_es_revision": "5bc4493d463cf000c1f0b50f8d56886a392ed4ab",
+    "translation_es_en_revision": "c96e2c5399ebfae4fc43d9669556b9afa74bb69d",
+    "tts_voice_revision": "v1.0.0"
+  },
+  "environment": {
+    "platform": "macOS-26.6-arm64-arm-64bit",
+    "python": "3.12.16",
+    "wall_ms": 12441.742959,
+    "process_cpu_ms": 29239.681,
+    "process_cpu_percent_of_one_core": 235.01273974518867,
+    "peak_rss_platform_units": 2048933888
+  },
+  "summary": {
+    "wer": {
+      "n": 15,
+      "min": 0.0,
+      "p50": 0.07692307692307693,
+      "p95": 0.5,
+      "max": 0.5
+    },
+    "cer": {
+      "n": 15,
+      "min": 0.0,
+      "p50": 0.016666666666666666,
+      "p95": 0.20760233918128654,
+      "max": 0.20760233918128654
+    },
+    "asr_ms": {
+      "n": 15,
+      "min": 132.769416,
+      "p50": 165.319542,
+      "p95": 627.879834,
+      "max": 627.879834
+    },
+    "translation_ms": {
+      "n": 15,
+      "min": 75.455292,
+      "p50": 141.17525,
+      "p95": 3359.003917,
+      "max": 3359.003917
+    },
+    "tts_ms": {
+      "n": 15,
+      "min": 71.283333,
+      "p50": 150.270917,
+      "p95": 1087.184166,
+      "max": 1087.184166
+    },
+    "tts_rtf": {
+      "n": 15,
+      "min": 0.016914143128551138,
+      "p50": 0.018950595487795114,
+      "p95": 0.17518696274598552,
+      "max": 0.17518696274598552
+    }
+  },
+  "samples": [
+    {
+      "file": "ami_en2001b_1993_2020.wav",
+      "language": "en",
+      "audio_duration_ms": 25860.0,
+      "wer": 0.3181818181818182,
+      "cer": 0.20760233918128654,
+      "asr": {
+        "duration_ms": 627.879834,
+        "cold": true
+      },
+      "translation": {
+        "duration_ms": 3359.003917,
+        "cold": true
+      },
+      "tts": {
+        "duration_ms": 1087.184166,
+        "cold": true,
+        "audio_duration_ms": 17972.244897959183,
+        "rtf": 0.06049239659111555,
+        "output_bytes": 792576
+      },
+      "peak_rss": {
+        "after_asr": 385875968,
+        "after_translation": 1039663104,
+        "after_tts": 1232732160
+      }
+    },
+    {
+      "file": "fleurs_en_test_18066939864018796519.wav",
+      "language": "en",
+      "audio_duration_ms": 10380.0,
+      "wer": 0.1111111111111111,
+      "cer": 0.007692307692307693,
+      "asr": {
+        "duration_ms": 165.319542,
+        "cold": false
+      },
+      "translation": {
+        "duration_ms": 157.37175,
+        "cold": false
+      },
+      "tts": {
+        "duration_ms": 181.393834,
+        "cold": false,
+        "audio_duration_ms": 9404.081632653062,
+        "rtf": 0.01928884085503472,
+        "output_bytes": 414720
+      },
+      "peak_rss": {
+        "after_asr": 1335836672,
+        "after_translation": 1336377344,
+        "after_tts": 1385791488
+      }
+    },
+    {
+      "file": "fleurs_en_test_3529855487992513201.wav",
+      "language": "en",
+      "audio_duration_ms": 5640.0,
+      "wer": 0.0,
+      "cer": 0.0,
+      "asr": {
+        "duration_ms": 134.303666,
+        "cold": false
+      },
+      "translation": {
+        "duration_ms": 75.455292,
+        "cold": false
+      },
+      "tts": {
+        "duration_ms": 83.484291,
+        "cold": false,
+        "audio_duration_ms": 4446.621315192743,
+        "rtf": 0.01877476966944762,
+        "output_bytes": 196096
+      },
+      "peak_rss": {
+        "after_asr": 1385955328,
+        "after_translation": 1385971712,
+        "after_tts": 1389527040
+      }
+    },
+    {
+      "file": "fleurs_en_test_8173060820032255320.wav",
+      "language": "en",
+      "audio_duration_ms": 9140.0,
+      "wer": 0.35714285714285715,
+      "cer": 0.10101010101010101,
+      "asr": {
+        "duration_ms": 136.468334,
+        "cold": false
+      },
+      "translation": {
+        "duration_ms": 103.976833,
+        "cold": false
+      },
+      "tts": {
+        "duration_ms": 131.649,
+        "cold": false,
+        "audio_duration_ms": 6919.546485260771,
+        "rtf": 0.019025668847000837,
+        "output_bytes": 305152
+      },
+      "peak_rss": {
+        "after_asr": 1389707264,
+        "after_translation": 1389723648,
+        "after_tts": 1389740032
+      }
+    },
+    {
+      "file": "librispeech_test_clean_1089_134686_0000.wav",
+      "language": "en",
+      "audio_duration_ms": 10440.0,
+      "wer": 0.07142857142857142,
+      "cer": 0.0379746835443038,
+      "asr": {
+        "duration_ms": 167.857834,
+        "cold": false
+      },
+      "translation": {
+        "duration_ms": 178.309916,
+        "cold": false
+      },
+      "tts": {
+        "duration_ms": 214.238292,
+        "cold": false,
+        "audio_duration_ms": 11389.387755102041,
+        "rtf": 0.01881034315510321,
+        "output_bytes": 502272
+      },
+      "peak_rss": {
+        "after_asr": 1392001024,
+        "after_translation": 1392001024,
+        "after_tts": 1408827392
+      }
+    },
+    {
+      "file": "librispeech_test_clean_1221_135767_0010.wav",
+      "language": "en",
+      "audio_duration_ms": 8200.0,
+      "wer": 0.0,
+      "cer": 0.0,
+      "asr": {
+        "duration_ms": 149.362792,
+        "cold": false
+      },
+      "translation": {
+        "duration_ms": 119.70575,
+        "cold": false
+      },
+      "tts": {
+        "duration_ms": 149.710042,
+        "cold": false,
+        "audio_duration_ms": 7685.804988662132,
+        "rtf": 0.01947877186850925,
+        "output_bytes": 338944
+      },
+      "peak_rss": {
+        "after_asr": 1462845440,
+        "after_translation": 1462878208,
+        "after_tts": 1462910976
+      }
+    },
+    {
+      "file": "librispeech_test_clean_1284_1180_0010.wav",
+      "language": "en",
+      "audio_duration_ms": 8640.0,
+      "wer": 0.07692307692307693,
+      "cer": 0.014598540145985401,
+      "asr": {
+        "duration_ms": 160.729833,
+        "cold": false
+      },
+      "translation": {
+        "duration_ms": 162.539416,
+        "cold": false
+      },
+      "tts": {
+        "duration_ms": 167.075833,
+        "cold": false,
+        "audio_duration_ms": 8870.022675736962,
+        "rtf": 0.0188360096820292,
+        "output_bytes": 391168
+      },
+      "peak_rss": {
+        "after_asr": 1462927360,
+        "after_translation": 1462960128,
+        "after_tts": 1462960128
+      }
+    },
+    {
+      "file": "librispeech_test_clean_260_123440_0004.wav",
+      "language": "en",
+      "audio_duration_ms": 12020.0,
+      "wer": 0.0,
+      "cer": 0.0,
+      "asr": {
+        "duration_ms": 171.05575,
+        "cold": false
+      },
+      "translation": {
+        "duration_ms": 159.577375,
+        "cold": false
+      },
+      "tts": {
+        "duration_ms": 170.801541,
+        "cold": false,
+        "audio_duration_ms": 8788.75283446712,
+        "rtf": 0.01943410449889572,
+        "output_bytes": 387584
+      },
+      "peak_rss": {
+        "after_asr": 1462960128,
+        "after_translation": 1462976512,
+        "after_tts": 1500938240
+      }
+    },
+    {
+      "file": "fleurs_es_419_test_10931675615482490825.wav",
+      "language": "es",
+      "audio_duration_ms": 8640.0,
+      "wer": 0.5,
+      "cer": 0.08974358974358974,
+      "asr": {
+        "duration_ms": 144.302875,
+        "cold": false
+      },
+      "translation": {
+        "duration_ms": 496.098458,
+        "cold": true
+      },
+      "tts": {
+        "duration_ms": 807.464916,
+        "cold": true,
+        "audio_duration_ms": 4609.160997732427,
+        "rtf": 0.17518696274598552,
+        "output_bytes": 203264
+      },
+      "peak_rss": {
+        "after_asr": 1500938240,
+        "after_translation": 1760804864,
+        "after_tts": 1863106560
+      }
+    },
+    {
+      "file": "fleurs_es_419_test_4963359825952343829.wav",
+      "language": "es",
+      "audio_duration_ms": 13440.0,
+      "wer": 0.06896551724137931,
+      "cer": 0.016666666666666666,
+      "asr": {
+        "duration_ms": 190.269667,
+        "cold": false
+      },
+      "translation": {
+        "duration_ms": 130.0225,
+        "cold": false
+      },
+      "tts": {
+        "duration_ms": 149.141792,
+        "cold": false,
+        "audio_duration_ms": 8243.083900226757,
+        "rtf": 0.0180929605721831,
+        "output_bytes": 363520
+      },
+      "peak_rss": {
+        "after_asr": 1959313408,
+        "after_translation": 1959919616,
+        "after_tts": 1960738816
+      }
+    },
+    {
+      "file": "fleurs_es_419_test_5047945814639237534.wav",
+      "language": "es",
+      "audio_duration_ms": 9120.0,
+      "wer": 0.2631578947368421,
+      "cer": 0.08771929824561403,
+      "asr": {
+        "duration_ms": 154.091458,
+        "cold": false
+      },
+      "translation": {
+        "duration_ms": 81.008542,
+        "cold": false
+      },
+      "tts": {
+        "duration_ms": 107.774708,
+        "cold": false,
+        "audio_duration_ms": 5746.938775510203,
+        "rtf": 0.01875341154829546,
+        "output_bytes": 253440
+      },
+      "peak_rss": {
+        "after_asr": 1960902656,
+        "after_translation": 1960935424,
+        "after_tts": 1971896320
+      }
+    },
+    {
+      "file": "fleurs_es_419_test_7285658688146080595.wav",
+      "language": "es",
+      "audio_duration_ms": 7680.0,
+      "wer": 0.0,
+      "cer": 0.0,
+      "asr": {
+        "duration_ms": 132.769416,
+        "cold": false
+      },
+      "translation": {
+        "duration_ms": 81.141375,
+        "cold": false
+      },
+      "tts": {
+        "duration_ms": 71.283333,
+        "cold": false,
+        "audio_duration_ms": 4214.421768707483,
+        "rtf": 0.016914143128551138,
+        "output_bytes": 185856
+      },
+      "peak_rss": {
+        "after_asr": 1972142080,
+        "after_translation": 1972142080,
+        "after_tts": 1972142080
+      }
+    },
+    {
+      "file": "mls_es_test_10667_6706_000001.wav",
+      "language": "es",
+      "audio_duration_ms": 12800.0,
+      "wer": 0.05714285714285714,
+      "cer": 0.011111111111111112,
+      "asr": {
+        "duration_ms": 196.402333,
+        "cold": false
+      },
+      "translation": {
+        "duration_ms": 176.51,
+        "cold": false
+      },
+      "tts": {
+        "duration_ms": 192.983708,
+        "cold": false,
+        "audio_duration_ms": 9938.14058956916,
+        "rtf": 0.019418492449437795,
+        "output_bytes": 438272
+      },
+      "peak_rss": {
+        "after_asr": 1973878784,
+        "after_translation": 1973911552,
+        "after_tts": 2042839040
+      }
+    },
+    {
+      "file": "mls_es_test_3471_1378_000006.wav",
+      "language": "es",
+      "audio_duration_ms": 11460.0,
+      "wer": 0.2,
+      "cer": 0.06944444444444445,
+      "asr": {
+        "duration_ms": 274.759042,
+        "cold": false
+      },
+      "translation": {
+        "duration_ms": 141.17525,
+        "cold": false
+      },
+      "tts": {
+        "duration_ms": 150.270917,
+        "cold": false,
+        "audio_duration_ms": 7929.614512471655,
+        "rtf": 0.018950595487795114,
+        "output_bytes": 349696
+      },
+      "peak_rss": {
+        "after_asr": 2045231104,
+        "after_translation": 2045231104,
+        "after_tts": 2045231104
+      }
+    },
+    {
+      "file": "mls_es_test_8585_7405_000003.wav",
+      "language": "es",
+      "audio_duration_ms": 10940.0,
+      "wer": 0.15,
+      "cer": 0.08602150537634409,
+      "asr": {
+        "duration_ms": 249.921792,
+        "cold": false
+      },
+      "translation": {
+        "duration_ms": 135.384833,
+        "cold": false
+      },
+      "tts": {
+        "duration_ms": 107.728958,
+        "cold": false,
+        "audio_duration_ms": 6118.458049886622,
+        "rtf": 0.017607207097218927,
+        "output_bytes": 269824
+      },
+      "peak_rss": {
+        "after_asr": 2045411328,
+        "after_translation": 2045411328,
+        "after_tts": 2045411328
+      }
+    }
+  ],
+  "lockfiles": {
+    "uv_lock_sha256": "32d1c830150696e0cb2d205fe5f69ffc5915df3dea78b804a016f6dc571df772",
+    "npm_lock_sha256": "3280a9e7614f48a9e02bc5d1b96c10c79028e12cd2fca51c520f41cbd4148d57"
+  }
+}

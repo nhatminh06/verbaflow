@@ -1,0 +1,1211 @@
+[
+  {
+    "type": "ready",
+    "version": 1,
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "client_received_ms": 12
+  },
+  {
+    "type": "asr_loading",
+    "model_state": "ready",
+    "client_received_ms": 12
+  },
+  {
+    "type": "asr_ready",
+    "model_state": "ready",
+    "client_received_ms": 12
+  },
+  {
+    "type": "stats",
+    "frames_received": 11,
+    "rms": 0.001361,
+    "level": 0.001554,
+    "activity": false,
+    "session_elapsed_ms": 263,
+    "client_received_ms": 276
+  },
+  {
+    "type": "speech_segment_started",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "start_ms": 0,
+    "client_received_ms": 404
+  },
+  {
+    "type": "stats",
+    "frames_received": 23,
+    "rms": 0.002457,
+    "level": 0.004386,
+    "activity": false,
+    "session_elapsed_ms": 518,
+    "client_received_ms": 530
+  },
+  {
+    "type": "stats",
+    "frames_received": 35,
+    "rms": 0.001676,
+    "level": 0.002178,
+    "activity": false,
+    "session_elapsed_ms": 773,
+    "client_received_ms": 785
+  },
+  {
+    "type": "stats",
+    "frames_received": 47,
+    "rms": 0.001712,
+    "level": 0.001568,
+    "activity": false,
+    "session_elapsed_ms": 1028,
+    "client_received_ms": 1041
+  },
+  {
+    "type": "stats",
+    "frames_received": 59,
+    "rms": 0.002828,
+    "level": 0.002516,
+    "activity": false,
+    "session_elapsed_ms": 1283,
+    "client_received_ms": 1295
+  },
+  {
+    "type": "stats",
+    "frames_received": 71,
+    "rms": 0.004291,
+    "level": 0.004377,
+    "activity": false,
+    "session_elapsed_ms": 1537,
+    "client_received_ms": 1550
+  },
+  {
+    "type": "stats",
+    "frames_received": 83,
+    "rms": 0.025337,
+    "level": 0.063369,
+    "activity": true,
+    "session_elapsed_ms": 1791,
+    "client_received_ms": 1804
+  },
+  {
+    "type": "stats",
+    "frames_received": 95,
+    "rms": 0.10771,
+    "level": 0.128926,
+    "activity": true,
+    "session_elapsed_ms": 2046,
+    "client_received_ms": 2059
+  },
+  {
+    "type": "stats",
+    "frames_received": 107,
+    "rms": 0.069705,
+    "level": 0.106877,
+    "activity": true,
+    "session_elapsed_ms": 2300,
+    "client_received_ms": 2313
+  },
+  {
+    "type": "transcript_partial",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "revision": 1,
+    "text": "¡Pero no se puede ser, pero no se puede ser!",
+    "language": "es",
+    "start_ms": 0,
+    "end_ms": 1500,
+    "is_final": false,
+    "inference_latency_ms": 796,
+    "stable_text": "",
+    "provisional_text": "¡Pero no se puede ser, pero no se puede ser!",
+    "stability": "provisional",
+    "client_received_ms": 2431
+  },
+  {
+    "type": "asr_metrics",
+    "state": "completed",
+    "skipped_partials": 0,
+    "coalesced_partials": 0,
+    "inference_busy": true,
+    "client_received_ms": 2431
+  },
+  {
+    "type": "stats",
+    "frames_received": 119,
+    "rms": 0.015757,
+    "level": 0.053078,
+    "activity": true,
+    "session_elapsed_ms": 2554,
+    "client_received_ms": 2567
+  },
+  {
+    "type": "stats",
+    "frames_received": 131,
+    "rms": 0.00304,
+    "level": 0.009127,
+    "activity": true,
+    "session_elapsed_ms": 2811,
+    "client_received_ms": 2823
+  },
+  {
+    "type": "stats",
+    "frames_received": 143,
+    "rms": 0.186914,
+    "level": 0.114807,
+    "activity": true,
+    "session_elapsed_ms": 3066,
+    "client_received_ms": 3079
+  },
+  {
+    "type": "stats",
+    "frames_received": 155,
+    "rms": 0.130235,
+    "level": 0.084921,
+    "activity": true,
+    "session_elapsed_ms": 3321,
+    "client_received_ms": 3333
+  },
+  {
+    "type": "transcript_partial",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "revision": 2,
+    "text": "Contruyimos nuestras casas",
+    "language": "es",
+    "start_ms": 0,
+    "end_ms": 3000,
+    "is_final": false,
+    "inference_latency_ms": 138,
+    "stable_text": "",
+    "provisional_text": "Contruyimos nuestras casas",
+    "stability": "provisional",
+    "client_received_ms": 3367
+  },
+  {
+    "type": "asr_metrics",
+    "state": "completed",
+    "skipped_partials": 0,
+    "coalesced_partials": 0,
+    "inference_busy": true,
+    "client_received_ms": 3367
+  },
+  {
+    "type": "stats",
+    "frames_received": 167,
+    "rms": 0.061734,
+    "level": 0.08775,
+    "activity": true,
+    "session_elapsed_ms": 3575,
+    "client_received_ms": 3588
+  },
+  {
+    "type": "stats",
+    "frames_received": 179,
+    "rms": 0.062477,
+    "level": 0.070144,
+    "activity": true,
+    "session_elapsed_ms": 3830,
+    "client_received_ms": 3843
+  },
+  {
+    "type": "stats",
+    "frames_received": 191,
+    "rms": 0.013101,
+    "level": 0.047015,
+    "activity": true,
+    "session_elapsed_ms": 4086,
+    "client_received_ms": 4098
+  },
+  {
+    "type": "stats",
+    "frames_received": 203,
+    "rms": 0.118094,
+    "level": 0.142029,
+    "activity": true,
+    "session_elapsed_ms": 4342,
+    "client_received_ms": 4354
+  },
+  {
+    "type": "stats",
+    "frames_received": 215,
+    "rms": 0.012735,
+    "level": 0.041048,
+    "activity": true,
+    "session_elapsed_ms": 4597,
+    "client_received_ms": 4610
+  },
+  {
+    "type": "stats",
+    "frames_received": 227,
+    "rms": 0.001869,
+    "level": 0.002471,
+    "activity": false,
+    "session_elapsed_ms": 4852,
+    "client_received_ms": 4864
+  },
+  {
+    "type": "transcript_partial",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "revision": 3,
+    "text": "Contruyimos nuestras casas a partir de las plantas.",
+    "language": "es",
+    "start_ms": 0,
+    "end_ms": 4500,
+    "is_final": false,
+    "inference_latency_ms": 146,
+    "stable_text": "Contruyimos nuestras casas",
+    "provisional_text": "a partir de las plantas.",
+    "stability": "display_stable",
+    "client_received_ms": 4968
+  },
+  {
+    "type": "asr_metrics",
+    "state": "completed",
+    "skipped_partials": 0,
+    "coalesced_partials": 0,
+    "inference_busy": true,
+    "client_received_ms": 4968
+  },
+  {
+    "type": "translation_model_loading",
+    "source_language": "es",
+    "target_language": "en",
+    "model_state": "unloaded",
+    "client_received_ms": 4968
+  },
+  {
+    "type": "stats",
+    "frames_received": 239,
+    "rms": 0.028626,
+    "level": 0.05859,
+    "activity": true,
+    "session_elapsed_ms": 5104,
+    "client_received_ms": 5117
+  },
+  {
+    "type": "stats",
+    "frames_received": 251,
+    "rms": 0.101625,
+    "level": 0.13075,
+    "activity": true,
+    "session_elapsed_ms": 5357,
+    "client_received_ms": 5369
+  },
+  {
+    "type": "translation_model_ready",
+    "source_language": "es",
+    "target_language": "en",
+    "model_state": "ready",
+    "model_id": "Helsinki-NLP/opus-mt-es-en",
+    "client_received_ms": 5401
+  },
+  {
+    "type": "translation_partial",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "source_revision": 3,
+    "revision": 1,
+    "translation_revision": 1,
+    "text": "We built our houses.",
+    "source_language": "es",
+    "target_language": "en",
+    "is_final": false,
+    "model_id": "Helsinki-NLP/opus-mt-es-en",
+    "input_truncated": false,
+    "inference_latency_ms": 432,
+    "glossary_id": null,
+    "glossary_revision": null,
+    "terminology": [],
+    "terminology_applied": false,
+    "terminology_fallback": false,
+    "retrieval_latency_ms": 0,
+    "client_received_ms": 5401
+  },
+  {
+    "type": "translation_metrics",
+    "state": "completed",
+    "skipped_partials": 0,
+    "inference_busy": true,
+    "client_received_ms": 5401
+  },
+  {
+    "type": "stats",
+    "frames_received": 263,
+    "rms": 0.008158,
+    "level": 0.035778,
+    "activity": true,
+    "session_elapsed_ms": 5611,
+    "client_received_ms": 5623
+  },
+  {
+    "type": "stats",
+    "frames_received": 275,
+    "rms": 0.084519,
+    "level": 0.099995,
+    "activity": true,
+    "session_elapsed_ms": 5866,
+    "client_received_ms": 5878
+  },
+  {
+    "type": "stats",
+    "frames_received": 287,
+    "rms": 0.056334,
+    "level": 0.102377,
+    "activity": true,
+    "session_elapsed_ms": 6121,
+    "client_received_ms": 6133
+  },
+  {
+    "type": "stats",
+    "frames_received": 299,
+    "rms": 0.084663,
+    "level": 0.108729,
+    "activity": true,
+    "session_elapsed_ms": 6376,
+    "client_received_ms": 6389
+  },
+  {
+    "type": "transcript_partial",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "revision": 4,
+    "text": "Contruyimos nuestras casas a partir de las plantas y con ellas también fabricamos.",
+    "language": "es",
+    "start_ms": 0,
+    "end_ms": 6000,
+    "is_final": false,
+    "inference_latency_ms": 155,
+    "stable_text": "Contruyimos nuestras casas a partir de las plantas",
+    "provisional_text": "y con ellas también fabricamos.",
+    "stability": "display_stable",
+    "client_received_ms": 6566
+  },
+  {
+    "type": "asr_metrics",
+    "state": "completed",
+    "skipped_partials": 0,
+    "coalesced_partials": 0,
+    "inference_busy": true,
+    "client_received_ms": 6566
+  },
+  {
+    "type": "translation_partial",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "source_revision": 4,
+    "revision": 2,
+    "translation_revision": 2,
+    "text": "We built our houses from the plants",
+    "source_language": "es",
+    "target_language": "en",
+    "is_final": false,
+    "model_id": "Helsinki-NLP/opus-mt-es-en",
+    "input_truncated": false,
+    "inference_latency_ms": 35,
+    "glossary_id": null,
+    "glossary_revision": null,
+    "terminology": [],
+    "terminology_applied": false,
+    "terminology_fallback": false,
+    "retrieval_latency_ms": 0,
+    "client_received_ms": 6602
+  },
+  {
+    "type": "translation_metrics",
+    "state": "completed",
+    "skipped_partials": 0,
+    "inference_busy": true,
+    "client_received_ms": 6602
+  },
+  {
+    "type": "stats",
+    "frames_received": 311,
+    "rms": 0.178862,
+    "level": 0.138761,
+    "activity": true,
+    "session_elapsed_ms": 6629,
+    "client_received_ms": 6641
+  },
+  {
+    "type": "stats",
+    "frames_received": 323,
+    "rms": 0.083703,
+    "level": 0.095241,
+    "activity": true,
+    "session_elapsed_ms": 6883,
+    "client_received_ms": 6896
+  },
+  {
+    "type": "stats",
+    "frames_received": 335,
+    "rms": 0.001582,
+    "level": 0.003101,
+    "activity": false,
+    "session_elapsed_ms": 7137,
+    "client_received_ms": 7149
+  },
+  {
+    "type": "stats",
+    "frames_received": 347,
+    "rms": 0.001877,
+    "level": 0.001713,
+    "activity": false,
+    "session_elapsed_ms": 7392,
+    "client_received_ms": 7404
+  },
+  {
+    "type": "stats",
+    "frames_received": 359,
+    "rms": 0.240082,
+    "level": 0.19674,
+    "activity": true,
+    "session_elapsed_ms": 7648,
+    "client_received_ms": 7661
+  },
+  {
+    "type": "stats",
+    "frames_received": 371,
+    "rms": 0.068706,
+    "level": 0.0892,
+    "activity": true,
+    "session_elapsed_ms": 7904,
+    "client_received_ms": 7917
+  },
+  {
+    "type": "transcript_partial",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "revision": 5,
+    "text": "Contruyimos nuestras casas a partir de las plantas y con ellas también fabricamos ropa. La mayoría...",
+    "language": "es",
+    "start_ms": 0,
+    "end_ms": 7500,
+    "is_final": false,
+    "inference_latency_ms": 166,
+    "stable_text": "Contruyimos nuestras casas a partir de las plantas y con ellas también fabricamos",
+    "provisional_text": "ropa. La mayoría...",
+    "stability": "display_stable",
+    "client_received_ms": 8169
+  },
+  {
+    "type": "asr_metrics",
+    "state": "completed",
+    "skipped_partials": 0,
+    "coalesced_partials": 0,
+    "inference_busy": true,
+    "client_received_ms": 8169
+  },
+  {
+    "type": "stats",
+    "frames_received": 383,
+    "rms": 0.087423,
+    "level": 0.112201,
+    "activity": true,
+    "session_elapsed_ms": 8158,
+    "client_received_ms": 8170
+  },
+  {
+    "type": "translation_partial",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "source_revision": 5,
+    "revision": 3,
+    "translation_revision": 3,
+    "text": "We built our houses from plants and with them we also made",
+    "source_language": "es",
+    "target_language": "en",
+    "is_final": false,
+    "model_id": "Helsinki-NLP/opus-mt-es-en",
+    "input_truncated": false,
+    "inference_latency_ms": 52,
+    "glossary_id": null,
+    "glossary_revision": null,
+    "terminology": [],
+    "terminology_applied": false,
+    "terminology_fallback": false,
+    "retrieval_latency_ms": 0,
+    "client_received_ms": 8221
+  },
+  {
+    "type": "translation_metrics",
+    "state": "completed",
+    "skipped_partials": 0,
+    "inference_busy": true,
+    "client_received_ms": 8221
+  },
+  {
+    "type": "stats",
+    "frames_received": 395,
+    "rms": 0.108517,
+    "level": 0.112104,
+    "activity": true,
+    "session_elapsed_ms": 8411,
+    "client_received_ms": 8424
+  },
+  {
+    "type": "stats",
+    "frames_received": 407,
+    "rms": 0.027044,
+    "level": 0.062327,
+    "activity": true,
+    "session_elapsed_ms": 8666,
+    "client_received_ms": 8679
+  },
+  {
+    "type": "stats",
+    "frames_received": 419,
+    "rms": 0.007258,
+    "level": 0.021462,
+    "activity": true,
+    "session_elapsed_ms": 8922,
+    "client_received_ms": 8935
+  },
+  {
+    "type": "stats",
+    "frames_received": 431,
+    "rms": 0.109999,
+    "level": 0.078138,
+    "activity": true,
+    "session_elapsed_ms": 9177,
+    "client_received_ms": 9190
+  },
+  {
+    "type": "stats",
+    "frames_received": 443,
+    "rms": 0.136521,
+    "level": 0.120932,
+    "activity": true,
+    "session_elapsed_ms": 9430,
+    "client_received_ms": 9443
+  },
+  {
+    "type": "stats",
+    "frames_received": 455,
+    "rms": 0.020117,
+    "level": 0.056328,
+    "activity": true,
+    "session_elapsed_ms": 9683,
+    "client_received_ms": 9695
+  },
+  {
+    "type": "transcript_partial",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "revision": 6,
+    "text": "Contruyimos nuestras casas a partir de las plantas y con ellas también fabricamos ropa. La mayoría de los alimentos que ingenimos son...",
+    "language": "es",
+    "start_ms": 0,
+    "end_ms": 9000,
+    "is_final": false,
+    "inference_latency_ms": 177,
+    "stable_text": "Contruyimos nuestras casas a partir de las plantas y con ellas también fabricamos ropa. La mayoría",
+    "provisional_text": "de los alimentos que ingenimos son...",
+    "stability": "display_stable",
+    "client_received_ms": 9769
+  },
+  {
+    "type": "asr_metrics",
+    "state": "completed",
+    "skipped_partials": 0,
+    "coalesced_partials": 0,
+    "inference_busy": true,
+    "client_received_ms": 9769
+  },
+  {
+    "type": "translation_partial",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "source_revision": 6,
+    "revision": 4,
+    "translation_revision": 4,
+    "text": "We built our houses from plants and with them we also made clothes.",
+    "source_language": "es",
+    "target_language": "en",
+    "is_final": false,
+    "model_id": "Helsinki-NLP/opus-mt-es-en",
+    "input_truncated": false,
+    "inference_latency_ms": 60,
+    "glossary_id": null,
+    "glossary_revision": null,
+    "terminology": [],
+    "terminology_applied": false,
+    "terminology_fallback": false,
+    "retrieval_latency_ms": 0,
+    "client_received_ms": 9829
+  },
+  {
+    "type": "translation_metrics",
+    "state": "completed",
+    "skipped_partials": 0,
+    "inference_busy": true,
+    "client_received_ms": 9829
+  },
+  {
+    "type": "stats",
+    "frames_received": 467,
+    "rms": 0.05088,
+    "level": 0.067063,
+    "activity": true,
+    "session_elapsed_ms": 9936,
+    "client_received_ms": 9948
+  },
+  {
+    "type": "stats",
+    "frames_received": 479,
+    "rms": 0.006855,
+    "level": 0.018019,
+    "activity": true,
+    "session_elapsed_ms": 10191,
+    "client_received_ms": 10203
+  },
+  {
+    "type": "stats",
+    "frames_received": 491,
+    "rms": 0.001858,
+    "level": 0.002137,
+    "activity": false,
+    "session_elapsed_ms": 10445,
+    "client_received_ms": 10458
+  },
+  {
+    "type": "stats",
+    "frames_received": 503,
+    "rms": 0.013383,
+    "level": 0.006342,
+    "activity": false,
+    "session_elapsed_ms": 10699,
+    "client_received_ms": 10712
+  },
+  {
+    "type": "stats",
+    "frames_received": 515,
+    "rms": 0.140295,
+    "level": 0.14175,
+    "activity": true,
+    "session_elapsed_ms": 10954,
+    "client_received_ms": 10967
+  },
+  {
+    "type": "stats",
+    "frames_received": 527,
+    "rms": 0.046247,
+    "level": 0.09061,
+    "activity": true,
+    "session_elapsed_ms": 11208,
+    "client_received_ms": 11221
+  },
+  {
+    "type": "transcript_partial",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "revision": 7,
+    "text": "Contruyimos nuestras casas a partir de las plantas y con ellas también fabricamos ropa. La mayoría de los alimentos que ingenimos son plantas. Sin ella.",
+    "language": "es",
+    "start_ms": 0,
+    "end_ms": 10500,
+    "is_final": false,
+    "inference_latency_ms": 194,
+    "stable_text": "Contruyimos nuestras casas a partir de las plantas y con ellas también fabricamos ropa. La mayoría de los alimentos que ingenimos son",
+    "provisional_text": "plantas. Sin ella.",
+    "stability": "display_stable",
+    "client_received_ms": 11373
+  },
+  {
+    "type": "asr_metrics",
+    "state": "completed",
+    "skipped_partials": 0,
+    "coalesced_partials": 0,
+    "inference_busy": true,
+    "client_received_ms": 11373
+  },
+  {
+    "type": "translation_partial",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "source_revision": 7,
+    "revision": 5,
+    "translation_revision": 5,
+    "text": "We built our houses from plants and with them we also make clothes. Most of the food we engineer is",
+    "source_language": "es",
+    "target_language": "en",
+    "is_final": false,
+    "model_id": "Helsinki-NLP/opus-mt-es-en",
+    "input_truncated": false,
+    "inference_latency_ms": 86,
+    "glossary_id": null,
+    "glossary_revision": null,
+    "terminology": [],
+    "terminology_applied": false,
+    "terminology_fallback": false,
+    "retrieval_latency_ms": 0,
+    "client_received_ms": 11459
+  },
+  {
+    "type": "translation_metrics",
+    "state": "completed",
+    "skipped_partials": 0,
+    "inference_busy": true,
+    "client_received_ms": 11459
+  },
+  {
+    "type": "stats",
+    "frames_received": 539,
+    "rms": 0.002092,
+    "level": 0.003301,
+    "activity": false,
+    "session_elapsed_ms": 11461,
+    "client_received_ms": 11473
+  },
+  {
+    "type": "stats",
+    "frames_received": 551,
+    "rms": 0.213962,
+    "level": 0.133066,
+    "activity": true,
+    "session_elapsed_ms": 11717,
+    "client_received_ms": 11730
+  },
+  {
+    "type": "stats",
+    "frames_received": 563,
+    "rms": 0.099963,
+    "level": 0.103199,
+    "activity": true,
+    "session_elapsed_ms": 11973,
+    "client_received_ms": 11986
+  },
+  {
+    "type": "stats",
+    "frames_received": 575,
+    "rms": 0.151228,
+    "level": 0.142628,
+    "activity": true,
+    "session_elapsed_ms": 12229,
+    "client_received_ms": 12242
+  },
+  {
+    "type": "stats",
+    "frames_received": 587,
+    "rms": 0.046765,
+    "level": 0.032067,
+    "activity": true,
+    "session_elapsed_ms": 12483,
+    "client_received_ms": 12495
+  },
+  {
+    "type": "stats",
+    "frames_received": 599,
+    "rms": 0.150932,
+    "level": 0.119043,
+    "activity": true,
+    "session_elapsed_ms": 12738,
+    "client_received_ms": 12751
+  },
+  {
+    "type": "transcript_partial",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "revision": 8,
+    "text": "Contruyimos nuestras casas a partir de las plantas y con ellas también fabricamos ropa. La mayoría de los alimentos que ingenimos son plantas. Sin ellas, los animales no",
+    "language": "es",
+    "start_ms": 0,
+    "end_ms": 12000,
+    "is_final": false,
+    "inference_latency_ms": 198,
+    "stable_text": "Contruyimos nuestras casas a partir de las plantas y con ellas también fabricamos ropa. La mayoría de los alimentos que ingenimos son plantas. Sin",
+    "provisional_text": "ellas, los animales no",
+    "stability": "display_stable",
+    "client_received_ms": 12971
+  },
+  {
+    "type": "asr_metrics",
+    "state": "completed",
+    "skipped_partials": 0,
+    "coalesced_partials": 0,
+    "inference_busy": true,
+    "client_received_ms": 12971
+  },
+  {
+    "type": "stats",
+    "frames_received": 611,
+    "rms": 0.100753,
+    "level": 0.105263,
+    "activity": true,
+    "session_elapsed_ms": 12992,
+    "client_received_ms": 13004
+  },
+  {
+    "type": "translation_partial",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "source_revision": 8,
+    "revision": 6,
+    "translation_revision": 6,
+    "text": "We built our houses from plants and with them we also make clothes. Most of the food we engineer is plants.",
+    "source_language": "es",
+    "target_language": "en",
+    "is_final": false,
+    "model_id": "Helsinki-NLP/opus-mt-es-en",
+    "input_truncated": false,
+    "inference_latency_ms": 93,
+    "glossary_id": null,
+    "glossary_revision": null,
+    "terminology": [],
+    "terminology_applied": false,
+    "terminology_fallback": false,
+    "retrieval_latency_ms": 0,
+    "client_received_ms": 13064
+  },
+  {
+    "type": "translation_metrics",
+    "state": "completed",
+    "skipped_partials": 0,
+    "inference_busy": true,
+    "client_received_ms": 13064
+  },
+  {
+    "type": "stats",
+    "frames_received": 623,
+    "rms": 0.070457,
+    "level": 0.081847,
+    "activity": true,
+    "session_elapsed_ms": 13245,
+    "client_received_ms": 13257
+  },
+  {
+    "type": "stats",
+    "frames_received": 635,
+    "rms": 0.006896,
+    "level": 0.022378,
+    "activity": true,
+    "session_elapsed_ms": 13500,
+    "client_received_ms": 13513
+  },
+  {
+    "type": "stats",
+    "frames_received": 647,
+    "rms": 0.003676,
+    "level": 0.002831,
+    "activity": false,
+    "session_elapsed_ms": 13756,
+    "client_received_ms": 13769
+  },
+  {
+    "type": "stats",
+    "frames_received": 659,
+    "rms": 0.003609,
+    "level": 0.003059,
+    "activity": false,
+    "session_elapsed_ms": 14009,
+    "client_received_ms": 14021
+  },
+  {
+    "type": "stats",
+    "frames_received": 671,
+    "rms": 0.001922,
+    "level": 0.002008,
+    "activity": false,
+    "session_elapsed_ms": 14264,
+    "client_received_ms": 14276
+  },
+  {
+    "type": "stats",
+    "frames_received": 683,
+    "rms": 0.0,
+    "level": 1.8e-05,
+    "activity": false,
+    "session_elapsed_ms": 14517,
+    "client_received_ms": 14530
+  },
+  {
+    "type": "transcript_partial",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "revision": 9,
+    "text": "Contruyimos nuestras casas a partir de las plantas y con ellas también fabricamos ropa. La mayoría de los alimentos que ingenimos son plantas. Sin ellas, los animales no sobrevivirían.",
+    "language": "es",
+    "start_ms": 0,
+    "end_ms": 13500,
+    "is_final": false,
+    "inference_latency_ms": 209,
+    "stable_text": "Contruyimos nuestras casas a partir de las plantas y con ellas también fabricamos ropa. La mayoría de los alimentos que ingenimos son plantas. Sin ellas, los animales no",
+    "provisional_text": "sobrevivirían.",
+    "stability": "display_stable",
+    "client_received_ms": 14571
+  },
+  {
+    "type": "asr_metrics",
+    "state": "completed",
+    "skipped_partials": 0,
+    "coalesced_partials": 0,
+    "inference_busy": true,
+    "client_received_ms": 14571
+  },
+  {
+    "type": "translation_partial",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "source_revision": 9,
+    "revision": 7,
+    "translation_revision": 7,
+    "text": "We built our houses from plants and with them we also make clothes. Most of the food we engineer is plants. Without them, animals do not",
+    "source_language": "es",
+    "target_language": "en",
+    "is_final": false,
+    "model_id": "Helsinki-NLP/opus-mt-es-en",
+    "input_truncated": false,
+    "inference_latency_ms": 115,
+    "glossary_id": null,
+    "glossary_revision": null,
+    "terminology": [],
+    "terminology_applied": false,
+    "terminology_fallback": false,
+    "retrieval_latency_ms": 0,
+    "client_received_ms": 14686
+  },
+  {
+    "type": "translation_metrics",
+    "state": "completed",
+    "skipped_partials": 0,
+    "inference_busy": true,
+    "client_received_ms": 14686
+  },
+  {
+    "type": "stats",
+    "frames_received": 695,
+    "rms": 0.0,
+    "level": 0.0,
+    "activity": false,
+    "session_elapsed_ms": 14770,
+    "client_received_ms": 14782
+  },
+  {
+    "type": "speech_segment_ended",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "start_ms": 0,
+    "end_ms": 14040,
+    "reason": "silence",
+    "client_received_ms": 14930
+  },
+  {
+    "type": "transcript_final",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "revision": 10,
+    "text": "Contruyimos nuestras casas a partir de las plantas y con ellas también fabricamos ropa. La mayoría de los alimentos que ingenimos son plantas. Sin ellas, los animales no sobreviirían.",
+    "language": "es",
+    "start_ms": 0,
+    "end_ms": 14040,
+    "is_final": true,
+    "inference_latency_ms": 208,
+    "stable_text": "Contruyimos nuestras casas a partir de las plantas y con ellas también fabricamos ropa. La mayoría de los alimentos que ingenimos son plantas. Sin ellas, los animales no sobreviirían.",
+    "provisional_text": "",
+    "stability": "final",
+    "client_received_ms": 15139
+  },
+  {
+    "type": "asr_metrics",
+    "state": "completed",
+    "skipped_partials": 0,
+    "coalesced_partials": 0,
+    "inference_busy": true,
+    "client_received_ms": 15139
+  },
+  {
+    "type": "translation_final",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "source_revision": 10,
+    "revision": 8,
+    "translation_revision": 8,
+    "text": "We built our houses from plants and with them we also made clothes. Most of the food we engineer is plants. Without them, animals would not survive.",
+    "source_language": "es",
+    "target_language": "en",
+    "is_final": true,
+    "model_id": "Helsinki-NLP/opus-mt-es-en",
+    "input_truncated": false,
+    "inference_latency_ms": 124,
+    "glossary_id": null,
+    "glossary_revision": null,
+    "terminology": [],
+    "terminology_applied": false,
+    "terminology_fallback": false,
+    "retrieval_latency_ms": 0,
+    "client_received_ms": 15263
+  },
+  {
+    "type": "translation_metrics",
+    "state": "completed",
+    "skipped_partials": 0,
+    "inference_busy": true,
+    "client_received_ms": 15263
+  },
+  {
+    "type": "tts_model_loading",
+    "language": "en",
+    "model_state": "unloaded",
+    "client_received_ms": 15263
+  },
+  {
+    "type": "synthesis_started",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "translation_revision": 8,
+    "voice_id": "en_US-lessac-medium",
+    "target_language": "en",
+    "client_received_ms": 15263
+  },
+  {
+    "type": "tts_ready",
+    "language": "en",
+    "model_state": "ready",
+    "voice_id": "en_US-lessac-medium",
+    "client_received_ms": 20294
+  },
+  {
+    "type": "tts_audio_metadata",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "translation_revision": 8,
+    "voice_id": "en_US-lessac-medium",
+    "target_language": "en",
+    "encoding": "pcm_s16le",
+    "sample_rate_hz": 22050,
+    "channels": 1,
+    "sample_width_bytes": 2,
+    "sample_count": 186112,
+    "duration_ms": 8440,
+    "chunk_count": 12,
+    "synthesis_latency_ms": 5031,
+    "client_received_ms": 20295
+  },
+  {
+    "type": "tts_audio_chunk",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "sequence": 0,
+    "byte_length": 32000,
+    "final": false,
+    "client_received_ms": 20295
+  },
+  {
+    "type": "tts_audio_chunk",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "sequence": 1,
+    "byte_length": 32000,
+    "final": false,
+    "client_received_ms": 20296
+  },
+  {
+    "type": "tts_audio_chunk",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "sequence": 2,
+    "byte_length": 32000,
+    "final": false,
+    "client_received_ms": 20297
+  },
+  {
+    "type": "tts_audio_chunk",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "sequence": 3,
+    "byte_length": 32000,
+    "final": false,
+    "client_received_ms": 20298
+  },
+  {
+    "type": "tts_audio_chunk",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "sequence": 4,
+    "byte_length": 32000,
+    "final": false,
+    "client_received_ms": 20299
+  },
+  {
+    "type": "tts_audio_chunk",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "sequence": 5,
+    "byte_length": 32000,
+    "final": false,
+    "client_received_ms": 20300
+  },
+  {
+    "type": "tts_audio_chunk",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "sequence": 6,
+    "byte_length": 32000,
+    "final": false,
+    "client_received_ms": 20301
+  },
+  {
+    "type": "tts_audio_chunk",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "sequence": 7,
+    "byte_length": 32000,
+    "final": false,
+    "client_received_ms": 20302
+  },
+  {
+    "type": "tts_audio_chunk",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "sequence": 8,
+    "byte_length": 32000,
+    "final": false,
+    "client_received_ms": 20303
+  },
+  {
+    "type": "tts_audio_chunk",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "sequence": 9,
+    "byte_length": 32000,
+    "final": false,
+    "client_received_ms": 20304
+  },
+  {
+    "type": "tts_audio_chunk",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "sequence": 10,
+    "byte_length": 32000,
+    "final": false,
+    "client_received_ms": 20305
+  },
+  {
+    "type": "tts_audio_chunk",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "sequence": 11,
+    "byte_length": 20224,
+    "final": true,
+    "client_received_ms": 20306
+  },
+  {
+    "type": "synthesis_completed",
+    "session_id": "757262f716da4c7683256bbd81da5b67",
+    "utterance_id": "15520d7675804eef91542f26e0270a9a",
+    "translation_revision": 8,
+    "synthesis_latency_ms": 5031,
+    "audio_duration_ms": 8440,
+    "audio_bytes": 372224,
+    "client_received_ms": 20307
+  },
+  {
+    "type": "tts_metrics",
+    "state": "completed",
+    "inference_busy": true,
+    "client_received_ms": 20307
+  },
+  {
+    "type": "stopped",
+    "frames_received": 702,
+    "client_received_ms": 20307
+  }
+]

@@ -1,0 +1,13 @@
+.stable-prefix { color: var(--accent, #79e2b8); font-weight: 650; }
+.provisional-translation { margin-top: .65rem; padding-left: .75rem; border-left: 2px solid currentColor; opacity: .82; }
+@media (prefers-reduced-motion: reduce) { .state-dot, .meter > div { transition: none !important; animation: none !important; } }
+.pipeline-diagnostics { margin-top: 1rem; }
+.pipeline-diagnostics summary { min-height: 24px; display: flex; align-items: center; }
+.pipeline-diagnostics dl { display: grid; gap: .4rem; }
+.pipeline-diagnostics dl > div { display: grid; grid-template-columns: minmax(9rem, 1fr) 2fr; gap: .75rem; }
+.pipeline-diagnostics dt { text-transform: uppercase; font-size: .75rem; letter-spacing: .06em; }
+.pipeline-diagnostics dd { margin: 0; font-variant-numeric: tabular-nums; }
+
+@media (max-width: 480px) {
+  .pipeline-diagnostics dl > div { grid-template-columns: 1fr; gap: .2rem; }
+}

@@ -1,0 +1,14 @@
+[
+  {"source":"Inspect the robot arm before startup.","reference":"Inspeccione el brazo robótico antes del arranque.","source_language":"en","target_language":"es","expected":["robot arm"]},
+  {"source":"Replace the end effector after locking out power.","reference":"Sustituya el efector final después de bloquear la alimentación.","source_language":"en","target_language":"es","expected":["end effector"]},
+  {"source":"Press the emergency stop if the cell door opens.","reference":"Pulse la parada de emergencia si se abre la puerta de la celda.","source_language":"en","target_language":"es","expected":["emergency stop"]},
+  {"source":"Jog axis two with the teach pendant.","reference":"Mueva el eje dos con el terminal de programación.","source_language":"en","target_language":"es","expected":["teach pendant"]},
+  {"source":"The manipulator moves the part into the fixture.","reference":"El manipulador mueve la pieza al dispositivo de fijación.","source_language":"en","target_language":"es","expected":["robot arm"]},
+  {"source":"Verify the safety relay before production.","reference":"Verifique el relé de seguridad antes de la producción.","source_language":"en","target_language":"es","expected":[]},
+  {"source":"Inspeccione el brazo robótico antes del arranque.","reference":"Inspect the robot arm before startup.","source_language":"es","target_language":"en","expected":["brazo robótico"]},
+  {"source":"Cambie el efector final después de cortar la energía.","reference":"Replace the end effector after disconnecting power.","source_language":"es","target_language":"en","expected":["efector final"]},
+  {"source":"Pulse la parada de emergencia si se abre la puerta.","reference":"Press the emergency stop if the door opens.","source_language":"es","target_language":"en","expected":["parada de emergencia"]},
+  {"source":"Mueva el eje dos con el terminal de programación.","reference":"Jog axis two with the teach pendant.","source_language":"es","target_language":"en","expected":["terminal de programación"]},
+  {"source":"El manipulador coloca la pieza en el útil.","reference":"The manipulator places the part in the fixture.","source_language":"es","target_language":"en","expected":["brazo robótico"]},
+  {"source":"Compruebe el relé de seguridad antes de producir.","reference":"Check the safety relay before production.","source_language":"es","target_language":"en","expected":[]}
+]
