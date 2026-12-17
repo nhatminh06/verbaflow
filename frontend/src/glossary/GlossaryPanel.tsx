@@ -48,7 +48,7 @@ export function GlossaryPanel({ selectedId, onSelect }: { selectedId: string; on
     } catch (reason) { setError(reason instanceof Error ? reason.message : 'Glossary could not be deleted.') }
   }
   return <section className="glossary-card" aria-labelledby="glossary-title">
-    <div className="card-heading"><div><p className="eyebrow">LOCAL TERMINOLOGY</p><h2 id="glossary-title">Glossary workspace</h2></div><button onClick={() => void create()}>New glossary</button></div>
+    <div className="card-heading"><div><h2 id="glossary-title">Glossary</h2><p>Keep preferred terms consistent across translations.</p></div><button onClick={() => void create()}>New glossary</button></div>
     {error && <p className="asr-error" role="alert">{error}</p>}
     <div className="glossary-toolbar">
       <label>Active glossary<select value={selectedId} onChange={(event) => onSelect(event.target.value)}><option value="">None</option>{glossaries.map((item) => <option key={item.glossary_id} value={item.glossary_id}>{item.name} · r{item.revision}</option>)}</select></label>
