@@ -61,7 +61,7 @@ Run only commands actually configured by the implementation. If a command does n
 - The user requested Ponytail and Graphify. Check whether **actual callable** tools/plugins/integrations with these exact names (or an unambiguously documented matching tool) are available in the current environment.
 - If available, inspect their declared capabilities first and use each **only where applicable to M1**, without assuming what it does; record concrete output/citations/artifacts.
 - If unavailable, do not invent functions or install arbitrary packages with the same name. Implement normally using local tools and record `unavailable` in the milestone report.
-- Never let either integration become an undisclosed dependency for tests or app runtime. See `docs/INTEGRATIONS.md`.
+- Never let either integration become an undisclosed dependency for tests or app runtime. See the integrations section of `docs/ROADMAP.md`.
 
 ## Code review priorities
 - Audio frame duration/encoding correctness and resampler continuity across browser render quanta.
