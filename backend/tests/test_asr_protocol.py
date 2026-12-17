@@ -170,6 +170,29 @@ def test_final_transcript_is_translated_before_session_stops() -> None:
         receive_type(ws, "stopped")
 
 
+def test_stop_flushes_current_speech_before_translation() -> None:
+    settings = Settings(
+        stats_interval_seconds=99,
+        min_speech_ms=40,
+        end_silence_ms=1000,
+        pre_roll_ms=0,
+    )
+    client = TestClient(create_app(settings, FakeEngine(), FakeTranslator()))
+    with client.websocket_connect("/api/audio/ws", headers=ORIGIN) as ws:
+        start = start_message("en")
+        start.update({"translate": True, "target_language": "es"})
+        ws.send_json(start)
+        receive_type(ws, "ready")
+        receive_type(ws, "asr_ready")
+        ws.send_bytes(audio(12000))
+        ws.send_bytes(audio(12000))
+        ws.send_json({"type": "stop"})
+        final = receive_type(ws, "transcript_final")
+        translated = receive_type(ws, "translation_final")
+        assert translated["utterance_id"] == final["utterance_id"]
+        assert receive_type(ws, "stopped")["type"] == "stopped"
+
+
 def test_full_turn_delivers_typed_tts_metadata_then_binary_audio() -> None:
     settings = Settings(
         stats_interval_seconds=99,

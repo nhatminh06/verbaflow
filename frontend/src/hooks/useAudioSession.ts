@@ -25,6 +25,7 @@ export function useAudioSession() {
   const [playback, setPlayback] = useState<Playback>({ state: 'idle', error: '', muted: false })
   const [traces, setTraces] = useState<Partial<Record<PipelineTrace['stage'], PipelineTrace>>>({})
   const socketRef = useRef<WebSocket>()
+  const stopWaitRef = useRef<(completed: boolean) => void>()
   const captureRef = useRef<CaptureResources>()
   const aliveRef = useRef(true)
   const speakingRef = useRef(false)
@@ -37,6 +38,7 @@ export function useAudioSession() {
   )
 
   const cleanup = useCallback(async (sendStop = false) => {
+    stopWaitRef.current?.(false)
     const socket = socketRef.current
     socketRef.current = undefined
     if (sendStop && socket?.readyState === WebSocket.OPEN) socket.send(JSON.stringify({ type: 'stop' } satisfies ClientControl))
@@ -51,8 +53,32 @@ export function useAudioSession() {
 
   const stop = useCallback(async () => {
     setState('stopping')
-    await cleanup(true)
-    if (aliveRef.current) setState('idle')
+    playbackRef.current?.stop(true)
+    const capture = captureRef.current
+    captureRef.current = undefined
+    await stopCapture(capture)
+    const socket = socketRef.current
+    if (socket?.readyState !== WebSocket.OPEN) {
+      await cleanup()
+      if (aliveRef.current) setState('idle')
+      return
+    }
+    const completed = await new Promise<boolean>((resolve) => {
+      const finish = (receivedStopped: boolean) => {
+        window.clearTimeout(timer)
+        if (stopWaitRef.current === finish) stopWaitRef.current = undefined
+        resolve(receivedStopped)
+      }
+      const timer = window.setTimeout(() => finish(false), 180_000)
+      stopWaitRef.current = finish
+      try { socket.send(JSON.stringify({ type: 'stop' } satisfies ClientControl)) }
+      catch { finish(false) }
+    })
+    await cleanup()
+    if (aliveRef.current) {
+      if (completed) setState('idle')
+      else { setError('The session ended before translation finished. Try again.'); setState('error') }
+    }
   }, [cleanup])
 
   const start = useCallback(async (language: Language = 'auto', targetLanguage: TargetLanguage = 'es', terminology = false, glossaryId = '', retrievalMode: RetrievalMode = 'hybrid', provisionalTranslation = false) => {
@@ -92,6 +118,7 @@ export function useAudioSession() {
         if (typeof event.data !== 'string') return
         const message = JSON.parse(event.data) as ServerControl
         if (message.type === 'ready') setState('recording')
+        else if (message.type === 'stopped') stopWaitRef.current?.(true)
         else if (message.type === 'stats') setMetrics((value) => ({ ...value, serverFrames: message.frames_received, rms: message.rms, level: message.level, activity: message.activity, elapsedMs: message.session_elapsed_ms }))
         else if (message.type.startsWith('asr_') || message.type.startsWith('speech_segment_') || message.type.startsWith('transcript_')) dispatchTranscript(message)
         else if (message.type.startsWith('translation_')) dispatchTranslation(message)
@@ -102,7 +129,7 @@ export function useAudioSession() {
         else if (message.type === 'error') { setError(`Server rejected the session: ${message.code}`); setState('error'); void cleanup() }
       }
       socket.onerror = () => { setError('Could not connect to the local audio server.'); setState('error'); void cleanup() }
-      socket.onclose = (event) => { if (event.code !== 1000 && aliveRef.current) { setError(`Socket closed (${event.code}${event.reason ? `: ${event.reason}` : ''}).`); setState('error'); void cleanup() } }
+      socket.onclose = (event) => { stopWaitRef.current?.(false); if (event.code !== 1000 && aliveRef.current) { setError(`Socket closed (${event.code}${event.reason ? `: ${event.reason}` : ''}).`); setState('error'); void cleanup() } }
     } catch (reason) {
       await cleanup()
       setError(microphoneErrorMessage(reason))
